@@ -1,0 +1,912 @@
+[
+ {
+  "d": "a",
+  "skill": "Ethical and professional behaviour in corporate reporting",
+  "q": "Scenario: A financial controller is told by the chief executive that the company will miss its bank covenant unless inventory is valued above cost. The controller knows the valuation would breach IAS 2 and fears losing their job if they refuse. Which response best meets the ACCA Code of Ethics and Conduct?",
+  "o": [
+   "Prepare the valuation but reduce it slightly so the breach is less obvious",
+   "Decline to prepare the misleading valuation, explain the requirements of IAS 2 and the ethical principles involved, and escalate to those charged with governance if the pressure continues",
+   "Resign immediately without discussing the issue with anyone",
+   "Prepare the valuation because the chief executive is responsible for the financial statements"
+  ],
+  "a": 1,
+  "e": "The controller faces an intimidation threat. Integrity and objectivity require refusing to be associated with misleading information. The Code expects the issue to be raised and escalated internally, for example to the audit committee, before considering resignation or external disclosure.",
+  "id": "H001"
+ },
+ {
+  "d": "a",
+  "skill": "Ethical and professional behaviour in corporate reporting",
+  "q": "Scenario: A reporting accountant owns shares in a client whose year-end inventory valuation she is advising on. The valuation will affect a profit-related earn-out payable to her. Which threats are most relevant, and what should she consider?",
+  "o": [
+   "A familiarity threat, which can be ignored if the valuation is disclosed",
+   "An advocacy threat only, which is acceptable because she owns the shares openly",
+   "A self-interest threat to objectivity; she should evaluate whether safeguards such as independent review can reduce the threat to an acceptable level, or decline the engagement",
+   "No threat, because share ownership is unrelated to inventory valuation"
+  ],
+  "a": 2,
+  "e": "Owning shares whose value depends on the outcome of her advice creates a self-interest threat to objectivity. She must evaluate the threat and apply safeguards, such as review by someone not involved, or decline if the threat cannot be reduced to an acceptable level.",
+  "id": "H002"
+ },
+ {
+  "d": "a",
+  "skill": "Consequences of unethical behaviour by management",
+  "q": "Scenario: Management capitalises advertising costs as an intangible asset to meet a profit target, arguing that the advertising will bring future sales. Which is the most important consequence for users of the financial statements?",
+  "o": [
+   "The tax authority will refund tax already paid",
+   "Cash flows from operating activities increase",
+   "There is no consequence because advertising always creates an asset",
+   "Assets and profit are overstated, so investors may overestimate performance and make decisions they would not otherwise make"
+  ],
+  "a": 3,
+  "e": "IAS 38 prohibits recognising internally generated brands and requires advertising to be expensed. Capitalising it overstates assets and profit, misleading users and conflicting with faithful representation and ethical reporting.",
+  "id": "H003"
+ },
+ {
+  "d": "a",
+  "skill": "Consequences of unethical behaviour by management",
+  "q": "Scenario: A listed company describes a large restructuring charge as 'non-recurring' for the fourth year running in its results announcement, while reporting underlying profit that excludes it. What ethical concern does this raise?",
+  "o": [
+   "Repeatedly presenting recurring costs as non-recurring may mislead users about sustainable performance, which conflicts with integrity and faithful representation",
+   "None, because alternative performance measures are unregulated and outside ethics",
+   "The concern is only that the charge should have been larger",
+   "None, provided the statutory profit is shown somewhere in the announcement"
+  ],
+  "a": 0,
+  "e": "Presenting recurring costs as non-recurring can mislead users about underlying performance. Even if statutory figures are available, knowingly presenting information in a misleading way conflicts with integrity.",
+  "id": "H004"
+ },
+ {
+  "d": "a",
+  "skill": "Ethical and professional behaviour in corporate reporting",
+  "q": "Scenario: A group accountant discovers that a subsidiary has paid bribes to secure contracts, recorded as consultancy fees. The finance director tells him to keep quiet because the contracts are profitable. What should the accountant do?",
+  "o": [
+   "Keep quiet because the payments are profitable for the group",
+   "Raise the matter through the appropriate internal channels, such as those charged with governance, and consider seeking professional advice or reporting externally if the issue is not resolved",
+   "Reclassify the payments as marketing costs to avoid detection",
+   "Discuss the details publicly on social media immediately"
+  ],
+  "a": 1,
+  "e": "Bribery is illegal, and recording it as consultancy fees misrepresents the financial statements. The accountant should escalate internally and, if not resolved, consider professional advice and whether disclosure to an appropriate authority is permitted or required.",
+  "id": "H005"
+ },
+ {
+  "d": "b",
+  "skill": "Elements of financial statements",
+  "q": "Scenario: A company receives a government grant of $2 million to build a factory, repayable only if it closes the factory within five years. Management intends to operate the factory for at least ten years. How should the grant be viewed under the Conceptual Framework definition of a liability?",
+  "o": [
+   "It is equity, because it was received from the government",
+   "It is a liability, because the grant might have to be repaid",
+   "It is not a liability, because the company has no present obligation to transfer an economic resource unless it chooses to close the factory",
+   "It is a liability until the five years have passed, regardless of intention"
+  ],
+  "a": 2,
+  "e": "A liability is a present obligation to transfer an economic resource. If the company has the practical ability to avoid repayment and intends to do so, there is no present obligation. The grant is recognised in accordance with IAS 20.",
+  "id": "H006"
+ },
+ {
+  "d": "b",
+  "skill": "Recognition, derecognition, measurement and materiality",
+  "q": "Scenario: An entity holds a licence that gives it the exclusive right to operate a ferry route. The licence cannot be sold separately, and future income depends heavily on uncertain demand. Which recognition issue under the Conceptual Framework is most relevant?",
+  "o": [
+   "Whether the licence is owned legally, which is the only test for an asset",
+   "Whether the licence was purchased for cash",
+   "Whether the licence has a physical form",
+   "Whether recognition provides relevant information and a faithful representation, given the existence uncertainty and measurement uncertainty"
+  ],
+  "a": 3,
+  "e": "Under the Conceptual Framework, an item meeting the definition of an asset may still not be recognised if recognition does not provide useful information, for example because of existence or measurement uncertainty.",
+  "id": "H007"
+ },
+ {
+  "d": "b",
+  "skill": "Qualitative characteristics of useful financial information",
+  "q": "Scenario: A company omits disclosure of a major customer that accounts for 40% of revenue, arguing that the information is commercially sensitive. Which qualitative characteristic is most directly undermined?",
+  "o": [
+   "Completeness, which is part of faithful representation, and relevance, because users need the information to assess risk",
+   "Verifiability, because the customer cannot be audited",
+   "Understandability, because the disclosure would be complex",
+   "Timeliness, because the disclosure would be late"
+  ],
+  "a": 0,
+  "e": "Omitting material information means the depiction is not complete, so it is not faithfully represented. The loss of a major customer would be relevant to users assessing risk.",
+  "id": "H008"
+ },
+ {
+  "d": "b",
+  "skill": "Role of the Conceptual Framework",
+  "q": "Scenario: A new type of digital token gives holders a right to a share of future revenue but no voting rights. No IFRS Accounting Standard deals specifically with such tokens. How should the issuer decide on the accounting treatment?",
+  "o": [
+   "Ignore the tokens until a standard is issued",
+   "Refer to the Conceptual Framework and to standards dealing with similar issues, as required by IAS 8, and apply judgement",
+   "Follow local tax rules",
+   "Treat the tokens as equity because they have no voting rights"
+  ],
+  "a": 1,
+  "e": "IAS 8 requires management, in the absence of a standard that specifically applies, to use judgement in developing a policy, referring to standards on similar issues and then to the Conceptual Framework.",
+  "id": "H009"
+ },
+ {
+  "d": "c",
+  "skill": "Revenue recognition under IFRS 15",
+  "q": "Scenario: A software company sells a licence together with installation and three years of support. The installation significantly customises the software, and the customer cannot benefit from the licence without it. How many performance obligations are there under IFRS 15?",
+  "o": [
+   "One performance obligation covering everything, because they were sold together",
+   "Three separate performance obligations in all cases",
+   "One combined performance obligation for the customised software and installation, plus a separate performance obligation for support if it is distinct",
+   "Two performance obligations: licence and installation combined, with support always included"
+  ],
+  "a": 2,
+  "e": "If goods or services are not distinct within the context of the contract, they are combined into a single performance obligation. The customised licence and installation are inputs to a combined item, while support may be distinct.",
+  "id": "H010"
+ },
+ {
+  "d": "c",
+  "skill": "Revenue recognition under IFRS 15",
+  "q": "Scenario: On 1 January a company enters a contract to deliver equipment for $500,000, payable on delivery on 31 December. The customer could have paid $460,000 in cash on delivery. What is the effect of the significant financing component?",
+  "o": [
+   "Revenue of $500,000 is recognised on delivery with no interest",
+   "Revenue of $500,000 is recognised on 1 January",
+   "Revenue of $460,000 is recognised on delivery and $40,000 is recognised as other income on 1 January",
+   "Revenue of $460,000 is recognised on delivery, and interest income is recognised over the year, if the financing component is significant"
+  ],
+  "a": 3,
+  "e": "If payment is deferred and the financing component is significant, the transaction price is adjusted to the cash selling price. Revenue is recognised at $460,000 when control transfers, and the difference is interest income over the credit period.",
+  "id": "H011"
+ },
+ {
+  "d": "c",
+  "skill": "Specific IFRS 15 arrangements",
+  "q": "Scenario: A retailer sells a machine for $10,000 and agrees to repurchase it in two years for $11,000. How should the arrangement be accounted for?",
+  "o": [
+   "As a financing arrangement: the machine remains an asset, the proceeds are a financial liability, and the difference is interest",
+   "As a lease, with the machine derecognised",
+   "As a sale, with revenue of $10,000 recognised immediately",
+   "As a sale with a right of return"
+  ],
+  "a": 0,
+  "e": "A forward or call option to repurchase the asset means the customer does not obtain control. If the repurchase price is equal to or greater than the original selling price, the arrangement is a financing arrangement.",
+  "id": "H012"
+ },
+ {
+  "d": "c",
+  "skill": "Specific IFRS 15 arrangements",
+  "q": "Scenario: An online platform arranges hotel bookings for customers. It does not control the rooms before booking, is not responsible for providing the accommodation, and earns a 15% commission. How much revenue should the platform recognise on a $1,000 booking?",
+  "o": [
+   "Nil, until the customer completes the stay",
+   "$150, as the platform is acting as an agent",
+   "$850, being the amount paid to the hotel",
+   "$1,000, as the platform is acting as a principal"
+  ],
+  "a": 1,
+  "e": "The platform does not control the specified service before transfer, so it is an agent and recognises revenue of the commission, $150.",
+  "id": "H013"
+ },
+ {
+  "d": "c",
+  "skill": "Contract costs, modifications and over-time revenue",
+  "q": "Scenario: A construction contract has a fixed price of $9 million and expected costs of $6 million. At the year end, costs incurred are $2.4 million. The performance obligation is satisfied over time and progress is measured using costs incurred. What revenue is recognised?",
+  "o": [
+   "$2.4 million",
+   "$3 million",
+   "$3.6 million",
+   "$9 million"
+  ],
+  "a": 2,
+  "e": "Progress is $2.4 million / $6 million = 40%. Revenue is 40% x $9 million = $3.6 million.",
+  "id": "H014"
+ },
+ {
+  "d": "c",
+  "skill": "Property, plant and equipment and impairment",
+  "q": "Scenario: A cash-generating unit has a carrying amount of $8 million, including goodwill of $1 million. Its fair value less costs of disposal is $5.5 million and its value in use is $6 million. How is the $2 million impairment loss allocated?",
+  "o": [
+   "Entirely to the other assets, leaving goodwill unchanged",
+   "Pro rata across all assets including goodwill",
+   "First to the other assets, and only then to goodwill",
+   "First to goodwill, reducing it to nil, and the remaining $1 million allocated pro rata to the other assets"
+  ],
+  "a": 3,
+  "e": "IAS 36 requires an impairment loss for a CGU to be allocated first to reduce goodwill, and then to the other assets pro rata to their carrying amounts.",
+  "id": "H015"
+ },
+ {
+  "d": "c",
+  "skill": "Property, plant and equipment and impairment",
+  "q": "Scenario: A building cost $12 million and has a carrying amount of $9 million. It is revalued to $13 million. What is recognised in other comprehensive income, ignoring tax?",
+  "o": [
+   "$4 million",
+   "$3 million",
+   "$13 million",
+   "$1 million"
+  ],
+  "a": 0,
+  "e": "The revaluation increase is the difference between the revalued amount and the carrying amount: $13 million - $9 million = $4 million, recognised in OCI.",
+  "id": "H016"
+ },
+ {
+  "d": "c",
+  "skill": "Investment property",
+  "q": "Scenario: A company owns a property that is partly owner-occupied and partly rented to tenants. The portions cannot be sold separately. When can the rented portion be classified as investment property?",
+  "o": [
+   "Only if the property is measured at cost",
+   "Only if the owner-occupied portion is an insignificant portion",
+   "Never, because the portions cannot be sold separately",
+   "Always, because any rented portion is investment property"
+  ],
+  "a": 1,
+  "e": "Under IAS 40, if portions could be sold or leased out separately under a finance lease, they are accounted for separately. If not, the property is investment property only if an insignificant portion is held for use in the business.",
+  "id": "H017"
+ },
+ {
+  "d": "c",
+  "skill": "Intangible assets",
+  "q": "Scenario: A company spent $300,000 on research and $500,000 on development of a new product. The development met all IAS 38 capitalisation criteria from 1 July, when $350,000 of the development costs had yet to be incurred. What amount is capitalised?",
+  "o": [
+   "$500,000",
+   "$150,000",
+   "$350,000",
+   "$800,000"
+  ],
+  "a": 2,
+  "e": "Research costs are expensed. Development costs incurred after the criteria are met are capitalised, so $350,000 is capitalised and the earlier development costs of $150,000 remain expensed.",
+  "id": "H018"
+ },
+ {
+  "d": "c",
+  "skill": "Assets held for sale and discontinued operations",
+  "q": "Scenario: An asset with a carrying amount of $600,000 is classified as held for sale. Its fair value is $560,000 and costs to sell are $20,000. At what amount is the asset measured?",
+  "o": [
+   "$600,000",
+   "$560,000",
+   "$580,000",
+   "$540,000"
+  ],
+  "a": 3,
+  "e": "IFRS 5 measures assets held for sale at the lower of carrying amount and fair value less costs to sell: $560,000 - $20,000 = $540,000.",
+  "id": "H019"
+ },
+ {
+  "d": "c",
+  "skill": "Classification and measurement of financial instruments",
+  "q": "Scenario: A company buys bonds with the intention of holding them to collect the contractual interest and principal. The bonds pay fixed interest and principal, but the company sells some bonds occasionally because of a deterioration in credit risk. How are the bonds classified?",
+  "o": [
+   "At amortised cost, because sales due to increased credit risk do not necessarily contradict a hold-to-collect business model",
+   "At cost less impairment under IAS 39",
+   "At FVOCI, because sales have occurred",
+   "At FVTPL, because any sale means the business model is trading"
+  ],
+  "a": 0,
+  "e": "IFRS 9 states that sales due to an increase in credit risk are not inconsistent with a business model of holding assets to collect contractual cash flows, so amortised cost classification can still apply.",
+  "id": "H020"
+ },
+ {
+  "d": "c",
+  "skill": "Expected credit losses",
+  "q": "Scenario: A bank holds a loan whose credit risk has increased significantly since initial recognition, but the loan is not credit-impaired. The 12-month expected credit loss is $20,000 and the lifetime expected credit loss is $90,000. What loss allowance is recognised?",
+  "o": [
+   "$20,000",
+   "$90,000",
+   "$70,000",
+   "$110,000"
+  ],
+  "a": 1,
+  "e": "Because credit risk has increased significantly since initial recognition, the loss allowance is measured at lifetime expected credit losses, $90,000.",
+  "id": "H021"
+ },
+ {
+  "d": "c",
+  "skill": "Derivatives and hedge accounting",
+  "q": "Scenario: A company expects to buy inventory in a foreign currency in six months and enters a forward contract to hedge the foreign currency risk. It designates the forward as a cash flow hedge. Where is the effective portion of the change in fair value of the forward recognised before the purchase?",
+  "o": [
+   "In profit or loss",
+   "Directly in retained earnings",
+   "In other comprehensive income, in the cash flow hedge reserve",
+   "As an adjustment to inventory before the purchase"
+  ],
+  "a": 2,
+  "e": "The effective portion of gains and losses on a cash flow hedging instrument is recognised in OCI. When the inventory is recognised, the amount may be reclassified as a basis adjustment to the inventory.",
+  "id": "H022"
+ },
+ {
+  "d": "c",
+  "skill": "Identifying leases and lessee accounting",
+  "q": "Scenario: A lessee signs a five-year lease with annual payments of $100,000 in arrears. The interest rate implicit in the lease is 6%. The present value of an annuity of $1 for five years at 6% is 4.212. What is the initial lease liability?",
+  "o": [
+   "$500,000",
+   "$400,000",
+   "$446,500",
+   "$421,200"
+  ],
+  "a": 3,
+  "e": "The lease liability is the present value of the lease payments: $100,000 x 4.212 = $421,200.",
+  "id": "H023"
+ },
+ {
+  "d": "c",
+  "skill": "Identifying leases and lessee accounting",
+  "q": "Scenario: A contract allows a customer to use a specified asset, but the supplier has the substantive right to substitute an alternative asset throughout the period and would benefit economically from doing so. Does the contract contain a lease?",
+  "o": [
+   "No, because there is no identified asset",
+   "No, because leases require fixed payments",
+   "Yes, if the contract is longer than twelve months",
+   "Yes, because the customer uses an asset for a period of time"
+  ],
+  "a": 0,
+  "e": "An identified asset does not exist if the supplier has a substantive substitution right. A substitution right is substantive if the supplier has the practical ability to substitute and would benefit economically from doing so.",
+  "id": "H024"
+ },
+ {
+  "d": "c",
+  "skill": "Lessor accounting, lease changes and sale and leaseback",
+  "q": "Scenario: A seller-lessee transfers an asset to a buyer-lessor and leases it back. The transfer meets the IFRS 15 criteria for a sale. The asset's carrying amount was $800,000 and its fair value is $1 million. The right-of-use asset retained is measured at $320,000. What gain is recognised on the rights transferred?",
+  "o": [
+   "$320,000",
+   "$120,000",
+   "$80,000",
+   "$200,000"
+  ],
+  "a": 1,
+  "e": "The total gain is $200,000. The proportion relating to rights retained is $320,000 / $800,000 = 40%, so 60% relates to rights transferred: $120,000.",
+  "id": "H025"
+ },
+ {
+  "d": "c",
+  "skill": "Employee benefits",
+  "q": "Scenario: A defined benefit plan has an obligation of $10 million and plan assets of $12 million. The present value of available refunds and reductions in future contributions is $1.2 million. What net defined benefit asset is recognised?",
+  "o": [
+   "$12 million",
+   "$2 million",
+   "$1.2 million",
+   "$0.8 million"
+  ],
+  "a": 2,
+  "e": "The surplus is $2 million, but the asset ceiling limits the net asset to $1.2 million, the present value of economic benefits available.",
+  "id": "H026"
+ },
+ {
+  "d": "c",
+  "skill": "Employee benefits",
+  "q": "Scenario: A company grants employees 20 days of paid holiday a year. Unused holiday can be carried forward for one year. At the year end, employees have unused holiday entitlement. How is this treated under IAS 19?",
+  "o": [
+   "As a contingent liability, disclosed only",
+   "As an expense only when the holiday is taken",
+   "No accounting is required for holiday pay",
+   "As a liability for the expected cost of the unused entitlement, because it is an accumulating paid absence"
+  ],
+  "a": 3,
+  "e": "Accumulating paid absences are those that can be carried forward. A liability is recognised for the expected additional cost of unused entitlements at the reporting date.",
+  "id": "H027"
+ },
+ {
+  "d": "c",
+  "skill": "Current and deferred tax",
+  "q": "Scenario: An asset has a carrying amount of $500,000 and a tax base of $350,000. The tax rate is 20%. What deferred tax is recognised?",
+  "o": [
+   "A deferred tax liability of $30,000",
+   "A deferred tax liability of $150,000",
+   "A deferred tax asset of $30,000",
+   "A deferred tax liability of $100,000"
+  ],
+  "a": 0,
+  "e": "The taxable temporary difference is $150,000. Deferred tax liability = 20% x $150,000 = $30,000.",
+  "id": "H028"
+ },
+ {
+  "d": "c",
+  "skill": "Current and deferred tax",
+  "q": "Scenario: In a business combination, the fair value of an acquired intangible asset exceeds its tax base. How is the deferred tax on this difference treated?",
+  "o": [
+   "The deferred tax is recognised directly in equity",
+   "A deferred tax liability is recognised, which increases goodwill",
+   "A deferred tax asset is recognised and reduces goodwill",
+   "No deferred tax is recognised because of the initial recognition exemption"
+  ],
+  "a": 1,
+  "e": "The initial recognition exemption does not apply to business combinations. Deferred tax is recognised on fair value adjustments, and affects goodwill.",
+  "id": "H029"
+ },
+ {
+  "d": "c",
+  "skill": "Provisions, contingencies and events after the reporting period",
+  "q": "Scenario: A company has a legal claim against it at the year end. Legal advisers say there is a 30% chance of losing, in which case damages of $1 million would be payable. How should the claim be treated?",
+  "o": [
+   "Recognise a provision of $1 million",
+   "Recognise a provision of $300,000",
+   "Disclose a contingent liability, unless the possibility of an outflow is remote",
+   "Do nothing, because the claim is not certain"
+  ],
+  "a": 2,
+  "e": "A 30% chance is not probable, so no provision is recognised. The possible obligation is disclosed as a contingent liability unless the outflow is remote.",
+  "id": "H030"
+ },
+ {
+  "d": "c",
+  "skill": "Provisions, contingencies and events after the reporting period",
+  "q": "Scenario: A customer filed a claim before the year end. After the year end but before authorisation of the financial statements, the court decided the case against the company. How is this treated?",
+  "o": [
+   "As a prior period error",
+   "As a non-adjusting event, disclosed only",
+   "Ignored because the decision was after the year end",
+   "As an adjusting event, because it confirms that the company had a present obligation at the reporting date"
+  ],
+  "a": 3,
+  "e": "The settlement of a court case after the reporting period confirms the existence of a present obligation at the reporting date, so it is an adjusting event under IAS 10.",
+  "id": "H031"
+ },
+ {
+  "d": "c",
+  "skill": "Share-based payment",
+  "q": "Scenario: On 1 January Year 1, a company grants 100 options each to 200 employees, vesting after three years if they remain employed. Fair value at grant is $3 per option. At 31 December Year 1, the company expects 180 employees to remain. What expense is recognised in Year 1?",
+  "o": [
+   "$18,000",
+   "$54,000",
+   "$20,000",
+   "$6,000"
+  ],
+  "a": 0,
+  "e": "Expected cost = 180 x 100 x $3 = $54,000, recognised over three years, so $18,000 in Year 1.",
+  "id": "H032"
+ },
+ {
+  "d": "c",
+  "skill": "Fair value measurement",
+  "q": "Scenario: A company values an investment using a model based on unobservable inputs, because there is no active market and no observable comparable prices. Which level of the fair value hierarchy applies?",
+  "o": [
+   "Level 1",
+   "Level 3",
+   "Level 2",
+   "Level 4"
+  ],
+  "a": 1,
+  "e": "Level 3 inputs are unobservable inputs for the asset or liability. IFRS 13 requires additional disclosures for Level 3 measurements.",
+  "id": "H033"
+ },
+ {
+  "d": "c",
+  "skill": "Presentation and disclosure under IFRS 18",
+  "q": "Scenario: A manufacturing company earns interest income on surplus cash deposits held with a bank. Under IFRS 18, in which category of the statement of profit or loss is the interest income classified?",
+  "o": [
+   "Income taxes",
+   "Operating",
+   "Investing",
+   "Financing"
+  ],
+  "a": 2,
+  "e": "Under IFRS 18, income from assets that generate returns individually and largely independently of other resources, such as interest on cash and investments, is classified in the investing category, unless the entity has a specified main business activity of investing in such assets.",
+  "id": "H034"
+ },
+ {
+  "d": "c",
+  "skill": "Presentation and disclosure under IFRS 18",
+  "q": "Scenario: A company incurs interest expense on a bank loan used to fund operations. Under IFRS 18, in which category is the interest expense classified?",
+  "o": [
+   "Investing",
+   "Discontinued operations",
+   "Operating",
+   "Financing"
+  ],
+  "a": 3,
+  "e": "Interest expense on borrowings and other liabilities arising from transactions that involve only the raising of finance is classified in the financing category under IFRS 18.",
+  "id": "H035"
+ },
+ {
+  "d": "c",
+  "skill": "Management-defined performance measures",
+  "q": "Scenario: Management reports 'adjusted operating profit' in its earnings release, excluding restructuring costs. Under IFRS 18, which disclosure is required in the financial statements?",
+  "o": [
+   "A reconciliation between adjusted operating profit and operating profit, with an explanation of why the measure provides useful information",
+   "Disclosure of adjusted operating profit on the face of the statement of financial position",
+   "No disclosure, because the measure appears only in the earnings release",
+   "A reconciliation to cash generated from operations only"
+  ],
+  "a": 0,
+  "e": "Adjusted operating profit is a management-defined performance measure. IFRS 18 requires disclosure in a single note, including a reconciliation to the most directly comparable subtotal, such as operating profit, and the income tax and NCI effects of reconciling items.",
+  "id": "H036"
+ },
+ {
+  "d": "c",
+  "skill": "Accounting policies, estimates and errors",
+  "q": "Scenario: A company changes its depreciation method for machinery from straight-line to reducing balance because of a change in the pattern of consumption of economic benefits. How is the change treated?",
+  "o": [
+   "As a revaluation",
+   "As a change in accounting estimate, applied prospectively",
+   "As a change in accounting policy, applied retrospectively",
+   "As a prior period error"
+  ],
+  "a": 1,
+  "e": "IAS 8 treats a change in depreciation method as a change in accounting estimate, applied prospectively.",
+  "id": "H037"
+ },
+ {
+  "d": "c",
+  "skill": "Going concern",
+  "q": "Scenario: After the reporting date, a company's main lender withdraws its loan facility, and management concludes that the company has no realistic alternative but to liquidate. How are the financial statements prepared?",
+  "o": [
+   "On a going concern basis, with assets measured at fair value",
+   "On a going concern basis, with disclosure of the withdrawal",
+   "Not on a going concern basis, because events after the reporting period indicate that the going concern assumption is no longer appropriate",
+   "On a going concern basis, with no disclosure"
+  ],
+  "a": 2,
+  "e": "IAS 10 and IFRS 18 require that financial statements are not prepared on a going concern basis if management determines after the reporting period that it intends to liquidate or cease trading, or has no realistic alternative.",
+  "id": "H038"
+ },
+ {
+  "d": "d",
+  "skill": "Acquisition method, goodwill and non-controlling interests",
+  "q": "Scenario: P acquired 80% of S for $900,000 when S's identifiable net assets at fair value were $1 million. The fair value of the 20% NCI was $200,000. Using the fair value method, what goodwill arises?",
+  "o": [
+   "$0",
+   "$180,000",
+   "$20,000",
+   "$100,000"
+  ],
+  "a": 3,
+  "e": "Goodwill = consideration $900,000 + NCI $200,000 - net assets $1 million = $100,000.",
+  "id": "H039"
+ },
+ {
+  "d": "d",
+  "skill": "Acquisition method, goodwill and non-controlling interests",
+  "q": "Scenario: P acquired 60% of S for $700,000 when S's identifiable net assets at fair value were $900,000. The fair value of the 40% NCI was $380,000. If NCI is measured at its proportionate share of net assets, what goodwill arises?",
+  "o": [
+   "$160,000",
+   "$140,000",
+   "$200,000",
+   "$180,000"
+  ],
+  "a": 0,
+  "e": "Under the proportionate share method, NCI = 40% x $900,000 = $360,000. Goodwill = $700,000 + $360,000 - $900,000 = $160,000. The fair value method would give $700,000 + $380,000 - $900,000 = $180,000, which includes goodwill attributable to the NCI.",
+  "id": "H040"
+ },
+ {
+  "d": "d",
+  "skill": "Step acquisitions, ownership changes and loss of control",
+  "q": "Scenario: P owns 80% of S. P sells a 10% holding for $150,000, retaining control. The carrying amount of the 10% share of S's net assets including goodwill attributable to NCI is $110,000. How is the $40,000 difference treated?",
+  "o": [
+   "Recognised as a gain in profit or loss",
+   "Credited to equity attributable to owners of the parent",
+   "Deducted from goodwill",
+   "Recognised in other comprehensive income"
+  ],
+  "a": 1,
+  "e": "A disposal that does not result in loss of control is an equity transaction. The difference between the proceeds and the adjustment to NCI is recognised in equity attributable to the parent's owners.",
+  "id": "H041"
+ },
+ {
+  "d": "d",
+  "skill": "Step acquisitions, ownership changes and loss of control",
+  "q": "Scenario: P acquired 30% of S in Year 1, accounting for it as an associate. In Year 4, P acquired a further 40%, obtaining control. At the acquisition date, the 30% holding had a carrying amount of $300,000 and a fair value of $420,000. What is recognised?",
+  "o": [
+   "A gain of $120,000 in other comprehensive income",
+   "A gain of $120,000 directly in equity",
+   "A gain of $120,000 in profit or loss, and the fair value of $420,000 is included in calculating goodwill",
+   "No gain, and the carrying amount of $300,000 is included in calculating goodwill"
+  ],
+  "a": 2,
+  "e": "In a business combination achieved in stages, the previously held interest is remeasured to fair value at the acquisition date, and the gain or loss is recognised in profit or loss. The fair value forms part of the consideration in the goodwill calculation.",
+  "id": "H042"
+ },
+ {
+  "d": "d",
+  "skill": "Consolidation procedures",
+  "q": "Scenario: P sold goods costing $60,000 to its 75% subsidiary S for $80,000. At the year end, S still holds half of these goods. What unrealised profit is eliminated from inventory?",
+  "o": [
+   "$7,500",
+   "$20,000",
+   "$15,000",
+   "$10,000"
+  ],
+  "a": 3,
+  "e": "Profit on the sale is $20,000, and half remains in inventory, so $10,000 is eliminated. The elimination is in full, not restricted to the parent's share.",
+  "id": "H043"
+ },
+ {
+  "d": "d",
+  "skill": "Consolidation procedures",
+  "q": "Scenario: S, an 80% subsidiary, sold goods to P at a markup. At the year end, unrealised profit in P's inventory is $5,000. How is the elimination reflected in the NCI?",
+  "o": [
+   "The NCI's share of S's profit is reduced by 20% of $5,000, because the seller is the subsidiary",
+   "The NCI's share is increased by $5,000",
+   "The NCI is not affected, because the goods are held by the parent",
+   "The NCI's share is reduced by 80% of $5,000"
+  ],
+  "a": 0,
+  "e": "Unrealised profit on sales by a subsidiary is eliminated against the subsidiary's profit, so the NCI bears its share of the adjustment.",
+  "id": "H044"
+ },
+ {
+  "d": "d",
+  "skill": "Business combinations and the control principle",
+  "q": "Scenario: P holds 45% of the voting rights of S. The remaining shares are held by thousands of unrelated investors, none holding more than 1%. P has consistently been able to appoint the majority of the board. Does P control S?",
+  "o": [
+   "Yes, but only if P holds more than 50% of the voting rights",
+   "Yes, P has de facto power because its voting rights are sufficient to give it the practical ability to direct the relevant activities",
+   "No, because P holds less than 50% of the voting rights",
+   "No, because control requires 100% ownership"
+  ],
+  "a": 1,
+  "e": "IFRS 10 recognises that an investor can have power with less than a majority of voting rights, considering the size of its holding relative to the dispersion of other holdings.",
+  "id": "H045"
+ },
+ {
+  "d": "d",
+  "skill": "Associates and joint arrangements",
+  "q": "Scenario: Two parties set up an arrangement through a separate vehicle. The contractual arrangement gives each party rights to the net assets of the vehicle, and decisions require unanimous consent. How is the arrangement classified and accounted for by an investor?",
+  "o": [
+   "A financial asset at fair value",
+   "A joint operation, with the share of assets and liabilities recognised",
+   "A joint venture, accounted for using the equity method",
+   "A subsidiary, fully consolidated"
+  ],
+  "a": 2,
+  "e": "Where parties have rights to the net assets of the arrangement, it is a joint venture, accounted for using the equity method under IFRS 11 and IAS 28.",
+  "id": "H046"
+ },
+ {
+  "d": "d",
+  "skill": "Associates and joint arrangements",
+  "q": "Scenario: A holds 25% of B and has significant influence. During the year B made a profit of $200,000 and paid a dividend of $80,000. What is A's share recognised in profit or loss under the equity method?",
+  "o": [
+   "$20,000",
+   "$30,000",
+   "$80,000",
+   "$50,000"
+  ],
+  "a": 3,
+  "e": "Under the equity method, the investor recognises its share of the associate's profit: 25% x $200,000 = $50,000. Dividends reduce the carrying amount of the investment.",
+  "id": "H047"
+ },
+ {
+  "d": "d",
+  "skill": "Foreign currency transactions and foreign operations",
+  "q": "Scenario: On 1 November, a company bought goods from a foreign supplier for FC 100,000 when the exchange rate was FC 2 = $1. At 31 December, the payable is still outstanding and the rate is FC 2.5 = $1. What exchange difference is recognised in profit or loss?",
+  "o": [
+   "A gain of $10,000",
+   "A gain of $5,000",
+   "Nil, because the payable is unsettled",
+   "A loss of $10,000"
+  ],
+  "a": 0,
+  "e": "The payable was recorded at $50,000 and is retranslated at $40,000, giving an exchange gain of $10,000 in profit or loss.",
+  "id": "H048"
+ },
+ {
+  "d": "d",
+  "skill": "Foreign currency transactions and foreign operations",
+  "q": "Scenario: A parent disposes of its entire interest in a foreign subsidiary. Cumulative exchange losses of $70,000 on translating the subsidiary are held in the foreign currency translation reserve. How are they treated?",
+  "o": [
+   "Left in equity permanently",
+   "Reclassified to profit or loss as part of the gain or loss on disposal",
+   "Transferred to retained earnings without affecting profit or loss",
+   "Offset against the subsidiary's goodwill"
+  ],
+  "a": 1,
+  "e": "On disposal of a foreign operation, the cumulative exchange differences recognised in OCI are reclassified from equity to profit or loss.",
+  "id": "H049"
+ },
+ {
+  "d": "d",
+  "skill": "Consolidated statement of cash flows",
+  "q": "Scenario: During the year, a group acquired a subsidiary for cash of $5 million. The subsidiary had cash of $800,000. How is the acquisition presented in the consolidated statement of cash flows?",
+  "o": [
+   "A financing cash outflow of $4.2 million",
+   "An investing cash outflow of $5.8 million",
+   "An investing cash outflow of $4.2 million",
+   "An investing cash outflow of $5 million"
+  ],
+  "a": 2,
+  "e": "Cash flows from obtaining control of subsidiaries are presented as investing activities, net of cash and cash equivalents acquired: $5 million - $800,000 = $4.2 million.",
+  "id": "H050"
+ },
+ {
+  "d": "d",
+  "skill": "Separate financial statements, exemptions and IFRS 19",
+  "q": "Scenario: A subsidiary of a listed group does not have public accountability and its parent produces consolidated financial statements available for public use that comply with IFRS. What may the subsidiary do under IFRS 19?",
+  "o": [
+   "Not prepare financial statements at all",
+   "Elect to apply IFRS 19 and avoid applying IFRS recognition requirements",
+   "Apply IFRS 19 only if it is listed",
+   "Elect to apply IFRS 19, applying IFRS recognition and measurement requirements with reduced disclosures"
+  ],
+  "a": 3,
+  "e": "IFRS 19 allows eligible subsidiaries without public accountability, whose parent prepares publicly available consolidated financial statements complying with IFRS, to apply reduced disclosure requirements.",
+  "id": "H051"
+ },
+ {
+  "d": "e",
+  "skill": "Earnings per share and performance measures",
+  "q": "Scenario: A company had 4 million ordinary shares in issue at the start of the year. On 1 July it made a 1 for 4 bonus issue. Profit attributable to ordinary shareholders was $2.2 million. What is basic EPS?",
+  "o": [
+   "44c",
+   "48.9c",
+   "50c",
+   "55c"
+  ],
+  "a": 0,
+  "e": "The bonus issue of 1 million shares is treated as outstanding for the whole year, so weighted average shares = 5 million. EPS = $2.2 million / 5 million = 44c.",
+  "id": "H052"
+ },
+ {
+  "d": "e",
+  "skill": "Earnings per share and performance measures",
+  "q": "Scenario: A company's earnings per share rose by 5%, but its gearing increased sharply after it borrowed to repurchase shares. How should an investor interpret the EPS increase?",
+  "o": [
+   "As evidence that liquidity has improved",
+   "With caution, because the increase may reflect a reduced number of shares and higher financial risk rather than improved operating performance",
+   "As irrelevant, because EPS is not affected by share repurchases",
+   "As clear evidence of improved operating performance"
+  ],
+  "a": 1,
+  "e": "A share repurchase reduces the weighted average number of shares and can increase EPS even if profit is unchanged. Increased borrowing raises financial risk, so investors should look beyond EPS.",
+  "id": "H053"
+ },
+ {
+  "d": "e",
+  "skill": "Interpreting financial and non-financial performance",
+  "q": "Scenario: A company reports increasing profits, but its receivables days have risen from 45 to 80 and it has begun factoring receivables with recourse. What should an analyst consider?",
+  "o": [
+   "That the increase in receivables days is always a sign of strong sales",
+   "That profits are of high quality because they are rising",
+   "Whether revenue is being recognised aggressively or collection is deteriorating, and whether the factoring has been accounted for correctly",
+   "That factoring with recourse always removes receivables from the statement of financial position"
+  ],
+  "a": 2,
+  "e": "Rising receivables days and recourse factoring can indicate collection problems or aggressive revenue recognition. With recourse, the risks and rewards may be retained, so the receivables should not be derecognised.",
+  "id": "H054"
+ },
+ {
+  "d": "e",
+  "skill": "Operating segments",
+  "q": "Scenario: A group has five operating segments. One segment has external revenue of $8 million and intersegment revenue of $4 million. Combined revenue of all segments, including intersegment revenue, is $100 million. Is the segment reportable based on the revenue test?",
+  "o": [
+   "Yes, but only if it also meets the profit and asset tests",
+   "No, because intersegment revenue is excluded from the revenue test",
+   "No, because external revenue of $8 million is only 8% of combined revenue",
+   "Yes, because segment revenue of $12 million is 12% of combined revenue, which is at least 10%"
+  ],
+  "a": 3,
+  "e": "The IFRS 8 revenue test uses segment revenue, including intersegment sales. $12 million / $100 million = 12%, so the segment meets the 10% threshold. Meeting any one of the thresholds makes a segment reportable.",
+  "id": "H055"
+ },
+ {
+  "d": "e",
+  "skill": "Quality of reporting for investors and management commentary",
+  "q": "Scenario: Investors are concerned that a company's management commentary highlights adjusted profit growth but does not explain a large decline in operating cash flow. What is the main issue?",
+  "o": [
+   "The commentary may lack balance and completeness, reducing its usefulness to investors assessing performance and prospects",
+   "Management commentary must always be audited",
+   "Adjusted profit is prohibited in all communications",
+   "Operating cash flow cannot be discussed in management commentary"
+  ],
+  "a": 0,
+  "e": "Management commentary should be balanced and complete. Focusing on favourable measures while omitting adverse cash flow trends can mislead investors.",
+  "id": "H056"
+ },
+ {
+  "d": "f",
+  "skill": "Contemporary issues in financial reporting",
+  "q": "Scenario: A company holds cryptocurrency as a long-term investment, not for sale in the ordinary course of business. It does not elect the revaluation model. How is the cryptocurrency measured at the reporting date?",
+  "o": [
+   "At fair value, with gains in other comprehensive income",
+   "At cost less any accumulated impairment losses",
+   "At fair value, with gains in profit or loss",
+   "At the lower of cost and net realisable value"
+  ],
+  "a": 1,
+  "e": "Cryptocurrency held as an investment is an intangible asset under IAS 38. Under the cost model it is carried at cost less impairment. It is not revalued unless an active market exists and the revaluation model is elected.",
+  "id": "H057"
+ },
+ {
+  "d": "f",
+  "skill": "Contemporary issues in financial reporting",
+  "q": "Scenario: A power company operates a coal-fired plant with a remaining useful life of 20 years. New climate regulation will require the plant to close in 8 years. What accounting effect should be considered?",
+  "o": [
+   "The change is treated as a prior period error",
+   "No change, because useful lives are fixed at acquisition",
+   "The useful life should be revised to 8 years, increasing depreciation, and the regulation may be an indicator of impairment",
+   "The plant should be reclassified as held for sale immediately"
+  ],
+  "a": 2,
+  "e": "Climate-related regulation can change the expected pattern of use of assets. Under IAS 16 the useful life is reviewed, and IAS 36 indicators of impairment may arise.",
+  "id": "H058"
+ },
+ {
+  "d": "f",
+  "skill": "IFRS S2 climate-related disclosures",
+  "q": "Scenario: A company reports its greenhouse gas emissions but excludes Scope 3 emissions, arguing that they are difficult to measure. Under IFRS S2, is this acceptable?",
+  "o": [
+   "Yes, Scope 3 emissions are voluntary in all cases",
+   "Yes, if the company discloses Scope 1 and Scope 2 emissions",
+   "No, but only for financial institutions",
+   "No, IFRS S2 requires disclosure of Scope 3 emissions, although measurement reliefs may be available in limited circumstances"
+  ],
+  "a": 3,
+  "e": "IFRS S2 requires disclosure of Scope 1, Scope 2 and Scope 3 greenhouse gas emissions. There is a transition relief allowing entities not to disclose Scope 3 in the first year of applying IFRS S2, but difficulty alone does not permit permanent omission.",
+  "id": "H059"
+ },
+ {
+  "d": "f",
+  "skill": "IFRS S1 general sustainability disclosures",
+  "q": "Scenario: An entity identifies a sustainability-related risk that could reasonably be expected to affect its cash flows over the long term. Management wants to omit it because the effects cannot be measured precisely. Under IFRS S1, what should the entity do?",
+  "o": [
+   "Disclose information about the risk, using reasonable and supportable information available without undue cost or effort, including qualitative information where appropriate",
+   "Omit the risk because precise measurement is impossible",
+   "Disclose the risk only if it affects the current period",
+   "Recognise a provision for the risk in the financial statements"
+  ],
+  "a": 0,
+  "e": "IFRS S1 requires disclosure of sustainability-related risks that could reasonably be expected to affect prospects. Measurement uncertainty does not justify omission; qualitative information may be provided.",
+  "id": "H060"
+ },
+ {
+  "d": "f",
+  "skill": "ISSB standards compared with ESRS",
+  "q": "Scenario: A European group reports under ESRS and its parent outside Europe reports under IFRS S1 and S2. Management asks why a pollution impact that does not affect the group's finances is disclosed under ESRS but not required under IFRS S2. What is the reason?",
+  "o": [
+   "ESRS disclosures are required only when impacts affect cash flows",
+   "ESRS apply double materiality, including impact materiality, whereas the ISSB Standards focus on financial materiality for primary users",
+   "IFRS S2 prohibits disclosure of pollution",
+   "ESRS apply only financial materiality and the ISSB Standards apply double materiality"
+  ],
+  "a": 1,
+  "e": "Double materiality under ESRS considers the entity's impacts on people and the environment even if they do not affect the entity financially. The ISSB Standards focus on information that is material to primary users' decisions.",
+  "id": "H061"
+ },
+ {
+  "d": "f",
+  "skill": "Adoption of new accounting standards",
+  "q": "Scenario: In 2026, a company is preparing for IFRS 18, which it has not yet applied. Investors ask about the expected effect on reported operating profit. What should the company disclose under IAS 8?",
+  "o": [
+   "Restated figures under IFRS 18 in the primary statements",
+   "Only the effect on income taxes",
+   "That IFRS 18 has been issued but not applied, and known or reasonably estimable information relevant to assessing its possible impact",
+   "Nothing until IFRS 18 becomes effective"
+  ],
+  "a": 2,
+  "e": "IAS 8 requires disclosure when an entity has not applied a new standard that has been issued but is not yet effective, including information relevant to assessing the possible impact.",
+  "id": "H062"
+ },
+ {
+  "d": "a",
+  "skill": "Consequences of unethical behaviour by management",
+  "q": "Scenario: Directors of a company facing a takeover bid instruct the finance team to delay recognising a large impairment until after the bid is resolved, to support the share price. Which statement best evaluates this?",
+  "o": [
+   "The instruction is acceptable because takeover bids are outside financial reporting",
+   "The instruction is acceptable if the impairment is recognised in the following year",
+   "The instruction is acceptable if the auditors agree to delay",
+   "The instruction is unethical because it deliberately misrepresents the financial statements and could mislead shareholders deciding how to respond to the bid"
+  ],
+  "a": 3,
+  "e": "Impairments must be recognised when IAS 36 requires them. Deliberately delaying recognition to influence a takeover misleads shareholders and breaches integrity and objectivity.",
+  "id": "H063"
+ },
+ {
+  "d": "b",
+  "skill": "Recognition, derecognition, measurement and materiality",
+  "q": "Scenario: An entity has developed a customer relationship through marketing, but cannot demonstrate control over the customer or measure the cost reliably. Under the Conceptual Framework and IAS 38, how is the relationship treated?",
+  "o": [
+   "It is not recognised as an asset, because internally generated customer relationships are not recognised and control and reliable measurement are lacking",
+   "It is recognised at fair value",
+   "It is recognised at the cost of marketing",
+   "It is recognised if future benefits are possible"
+  ],
+  "a": 0,
+  "e": "IAS 38 prohibits recognition of internally generated customer lists and relationships. They are not controlled in a way that meets the asset recognition requirements and cannot be measured reliably at cost.",
+  "id": "H064"
+ },
+ {
+  "d": "c",
+  "skill": "Borrowing costs",
+  "q": "Scenario: A company began constructing a qualifying asset on 1 March and borrowed $4 million at 7% on 1 March specifically for the construction. Surplus funds were invested, earning $30,000 before construction was suspended for an extended period from 1 September. What borrowing costs are capitalised for the year to 31 December?",
+  "o": [
+   "$233,333, being interest for ten months less investment income",
+   "$110,000, being interest for March to August less investment income, with no capitalisation during the suspension",
+   "$250,000, being interest for the full year",
+   "$140,000, being interest for March to August"
+  ],
+  "a": 1,
+  "e": "Specific borrowing costs incurred from March to August are $4 million x 7% x 6/12 = $140,000, less $30,000 investment income = $110,000. Capitalisation is suspended during extended periods in which active development is suspended.",
+  "id": "H065"
+ }
+]

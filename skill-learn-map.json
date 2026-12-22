@@ -1,0 +1,741 @@
+{
+ "Accounting policies, estimates and errors": {
+  "pages": [
+   "L10"
+  ],
+  "checks": [
+   [
+    "L10",
+    4
+   ]
+  ]
+ },
+ "Acquisition method, goodwill and non-controlling interests": {
+  "pages": [
+   "L12"
+  ],
+  "checks": [
+   [
+    "L12",
+    2
+   ],
+   [
+    "L12",
+    4
+   ],
+   [
+    "L12",
+    5
+   ]
+  ]
+ },
+ "Adoption of new accounting standards": {
+  "pages": [
+   "L18"
+  ],
+  "checks": [
+   [
+    "L18",
+    0
+   ],
+   [
+    "L18",
+    1
+   ]
+  ]
+ },
+ "Assets held for sale and discontinued operations": {
+  "pages": [
+   "L06",
+   "L15"
+  ],
+  "checks": [
+   [
+    "L06",
+    3
+   ],
+   [
+    "L15",
+    5
+   ]
+  ]
+ },
+ "Associates and joint arrangements": {
+  "pages": [
+   "L14"
+  ],
+  "checks": [
+   [
+    "L14",
+    0
+   ],
+   [
+    "L14",
+    1
+   ],
+   [
+    "L14",
+    2
+   ]
+  ]
+ },
+ "Borrowing costs": {
+  "pages": [
+   "L06"
+  ],
+  "checks": [
+   [
+    "L06",
+    5
+   ]
+  ]
+ },
+ "Business combinations and the control principle": {
+  "pages": [
+   "L12"
+  ],
+  "checks": [
+   [
+    "L12",
+    0
+   ],
+   [
+    "L12",
+    1
+   ]
+  ]
+ },
+ "Classification and measurement of financial instruments": {
+  "pages": [
+   "L07"
+  ],
+  "checks": [
+   [
+    "L07",
+    0
+   ],
+   [
+    "L07",
+    1
+   ]
+  ]
+ },
+ "Consequences of unethical behaviour by management": {
+  "pages": [
+   "L02"
+  ],
+  "checks": [
+   [
+    "L02",
+    0
+   ],
+   [
+    "L02",
+    4
+   ]
+  ]
+ },
+ "Consolidated statement of cash flows": {
+  "pages": [
+   "L15"
+  ],
+  "checks": [
+   [
+    "L15",
+    0
+   ],
+   [
+    "L15",
+    1
+   ]
+  ]
+ },
+ "Consolidation procedures": {
+  "pages": [
+   "L13"
+  ],
+  "checks": [
+   [
+    "L13",
+    0
+   ],
+   [
+    "L13",
+    1
+   ],
+   [
+    "L13",
+    2
+   ]
+  ]
+ },
+ "Contemporary issues in financial reporting": {
+  "pages": [
+   "L18"
+  ],
+  "checks": [
+   [
+    "L18",
+    2
+   ],
+   [
+    "L18",
+    3
+   ],
+   [
+    "L18",
+    4
+   ]
+  ]
+ },
+ "Contract costs, modifications and over-time revenue": {
+  "pages": [
+   "L05"
+  ],
+  "checks": [
+   [
+    "L05",
+    3
+   ]
+  ]
+ },
+ "Current and deferred tax": {
+  "pages": [
+   "L09"
+  ],
+  "checks": [
+   [
+    "L09",
+    3
+   ]
+  ]
+ },
+ "Derecognition and reclassification of financial instruments": {
+  "pages": [
+   "L07"
+  ],
+  "checks": [
+   [
+    "L07",
+    2
+   ]
+  ]
+ },
+ "Derivatives and hedge accounting": {
+  "pages": [
+   "L07"
+  ],
+  "checks": [
+   [
+    "L07",
+    3
+   ]
+  ]
+ },
+ "Earnings per share and performance measures": {
+  "pages": [
+   "L17"
+  ],
+  "checks": [
+   [
+    "L17",
+    0
+   ],
+   [
+    "L17",
+    1
+   ],
+   [
+    "L17",
+    2
+   ]
+  ]
+ },
+ "Elements of financial statements": {
+  "pages": [
+   "L04"
+  ],
+  "checks": [
+   [
+    "L04",
+    3
+   ]
+  ]
+ },
+ "Employee benefits": {
+  "pages": [
+   "L09"
+  ],
+  "checks": [
+   [
+    "L09",
+    0
+   ],
+   [
+    "L09",
+    1
+   ],
+   [
+    "L09",
+    2
+   ]
+  ]
+ },
+ "Ethical and professional behaviour in corporate reporting": {
+  "pages": [
+   "L01"
+  ],
+  "checks": [
+   [
+    "L01",
+    0
+   ],
+   [
+    "L01",
+    3
+   ]
+  ]
+ },
+ "Expected credit losses": {
+  "pages": [
+   "L07"
+  ],
+  "checks": [
+   [
+    "L07",
+    4
+   ],
+   [
+    "L07",
+    5
+   ]
+  ]
+ },
+ "Fair value measurement": {
+  "pages": [
+   "L11"
+  ],
+  "checks": [
+   [
+    "L11",
+    0
+   ],
+   [
+    "L11",
+    1
+   ]
+  ]
+ },
+ "Foreign currency transactions and foreign operations": {
+  "pages": [
+   "L14"
+  ],
+  "checks": [
+   [
+    "L14",
+    3
+   ],
+   [
+    "L14",
+    4
+   ],
+   [
+    "L14",
+    5
+   ]
+  ]
+ },
+ "Going concern": {
+  "pages": [
+   "L10",
+   "L03"
+  ],
+  "checks": []
+ },
+ "Government grants and government assistance": {
+  "pages": [
+   "L10"
+  ],
+  "checks": []
+ },
+ "IFRS S1 general sustainability disclosures": {
+  "pages": [
+   "L19"
+  ],
+  "checks": [
+   [
+    "L19",
+    0
+   ],
+   [
+    "L19",
+    1
+   ]
+  ]
+ },
+ "IFRS S2 climate-related disclosures": {
+  "pages": [
+   "L19"
+  ],
+  "checks": [
+   [
+    "L19",
+    2
+   ],
+   [
+    "L19",
+    3
+   ]
+  ]
+ },
+ "IFRS for SMEs compared with full IFRS": {
+  "pages": [
+   "L10"
+  ],
+  "checks": [
+   [
+    "L10",
+    5
+   ]
+  ]
+ },
+ "ISSB standards compared with ESRS": {
+  "pages": [
+   "L19"
+  ],
+  "checks": [
+   [
+    "L19",
+    4
+   ]
+  ]
+ },
+ "Identifying leases and lessee accounting": {
+  "pages": [
+   "L08"
+  ],
+  "checks": [
+   [
+    "L08",
+    0
+   ],
+   [
+    "L08",
+    1
+   ],
+   [
+    "L08",
+    2
+   ]
+  ]
+ },
+ "Intangible assets": {
+  "pages": [
+   "L06"
+  ],
+  "checks": [
+   [
+    "L06",
+    5
+   ]
+  ]
+ },
+ "Interpreting financial and non-financial performance": {
+  "pages": [
+   "L16"
+  ],
+  "checks": [
+   [
+    "L16",
+    1
+   ],
+   [
+    "L16",
+    2
+   ],
+   [
+    "L16",
+    3
+   ]
+  ]
+ },
+ "Investment property": {
+  "pages": [
+   "L06"
+  ],
+  "checks": [
+   [
+    "L06",
+    4
+   ]
+  ]
+ },
+ "Lessor accounting, lease changes and sale and leaseback": {
+  "pages": [
+   "L08"
+  ],
+  "checks": [
+   [
+    "L08",
+    3
+   ],
+   [
+    "L08",
+    4
+   ]
+  ]
+ },
+ "Management-defined performance measures": {
+  "pages": [
+   "L11",
+   "L17"
+  ],
+  "checks": [
+   [
+    "L11",
+    5
+   ],
+   [
+    "L17",
+    5
+   ]
+  ]
+ },
+ "Objectives and limitations of financial reporting": {
+  "pages": [
+   "L03"
+  ],
+  "checks": [
+   [
+    "L03",
+    1
+   ],
+   [
+    "L03",
+    3
+   ]
+  ]
+ },
+ "Operating segments": {
+  "pages": [
+   "L17"
+  ],
+  "checks": [
+   [
+    "L17",
+    3
+   ],
+   [
+    "L17",
+    4
+   ]
+  ]
+ },
+ "Presentation and disclosure under IFRS 18": {
+  "pages": [
+   "L11"
+  ],
+  "checks": [
+   [
+    "L11",
+    2
+   ],
+   [
+    "L11",
+    3
+   ],
+   [
+    "L11",
+    4
+   ]
+  ]
+ },
+ "Property, plant and equipment and impairment": {
+  "pages": [
+   "L06"
+  ],
+  "checks": [
+   [
+    "L06",
+    0
+   ],
+   [
+    "L06",
+    1
+   ],
+   [
+    "L06",
+    2
+   ]
+  ]
+ },
+ "Provisions, contingencies and events after the reporting period": {
+  "pages": [
+   "L10"
+  ],
+  "checks": [
+   [
+    "L10",
+    0
+   ],
+   [
+    "L10",
+    1
+   ],
+   [
+    "L10",
+    2
+   ],
+   [
+    "L10",
+    3
+   ]
+  ]
+ },
+ "Qualitative characteristics of useful financial information": {
+  "pages": [
+   "L04"
+  ],
+  "checks": [
+   [
+    "L04",
+    0
+   ],
+   [
+    "L04",
+    1
+   ]
+  ]
+ },
+ "Quality of reporting for investors and management commentary": {
+  "pages": [
+   "L17",
+   "L16"
+  ],
+  "checks": [
+   [
+    "L17",
+    5
+   ]
+  ]
+ },
+ "Recognition, derecognition, measurement and materiality": {
+  "pages": [
+   "L04"
+  ],
+  "checks": [
+   [
+    "L04",
+    2
+   ],
+   [
+    "L04",
+    4
+   ]
+  ]
+ },
+ "Related party disclosures": {
+  "pages": [
+   "L10"
+  ],
+  "checks": []
+ },
+ "Revenue recognition under IFRS 15": {
+  "pages": [
+   "L05"
+  ],
+  "checks": [
+   [
+    "L05",
+    0
+   ],
+   [
+    "L05",
+    1
+   ]
+  ]
+ },
+ "Role of the Conceptual Framework": {
+  "pages": [
+   "L03"
+  ],
+  "checks": [
+   [
+    "L03",
+    0
+   ],
+   [
+    "L03",
+    2
+   ]
+  ]
+ },
+ "Separate financial statements, exemptions and IFRS 19": {
+  "pages": [
+   "L15"
+  ],
+  "checks": [
+   [
+    "L15",
+    2
+   ],
+   [
+    "L15",
+    3
+   ],
+   [
+    "L15",
+    4
+   ]
+  ]
+ },
+ "Share-based payment": {
+  "pages": [
+   "L09"
+  ],
+  "checks": [
+   [
+    "L09",
+    4
+   ],
+   [
+    "L09",
+    5
+   ]
+  ]
+ },
+ "Specific IFRS 15 arrangements": {
+  "pages": [
+   "L05"
+  ],
+  "checks": [
+   [
+    "L05",
+    2
+   ],
+   [
+    "L05",
+    4
+   ]
+  ]
+ },
+ "Step acquisitions, ownership changes and loss of control": {
+  "pages": [
+   "L13"
+  ],
+  "checks": [
+   [
+    "L13",
+    3
+   ],
+   [
+    "L13",
+    4
+   ],
+   [
+    "L13",
+    5
+   ]
+  ]
+ }
+}
