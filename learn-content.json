@@ -1,0 +1,1345 @@
+[
+ {
+  "module": "A: Fundamental ethical and professional principles",
+  "domain": "a",
+  "pages": [
+   {
+    "id": "L01",
+    "title": "Ethics and the ACCA Code in corporate reporting",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Why ethics matters in strategic business reporting\n\nStrategic Business Reporting looks at corporate reports from the point of view of the people who use them: investors, lenders and other creditors. Those users rely on the financial statements to decide whether to buy shares, lend money or extend credit. If preparers manipulate the figures, users can lose money and confidence in reporting as a whole is damaged. That is why syllabus area A asks you to **appraise and discuss the importance of ethical and professional behaviour** in complying with accounting and sustainability standards.\n\nSBR questions on ethics are usually built into a scenario. You may be asked to identify the ethical issues, explain which fundamental principles are threatened, and recommend how the accountant should respond. Marks are awarded for applying the principles to the facts, not for listing them.\n\n## The five fundamental principles\n\nThe **ACCA Code of Ethics and Conduct** sets out five fundamental principles:\n\n| Principle | What it requires |\n| --- | --- |\n| Integrity | To be straightforward and honest in all professional and business relationships |\n| Objectivity | Not to compromise professional judgement because of bias, conflict of interest or undue influence |\n| Professional competence and due care | To maintain knowledge and skill at the level needed, and to act diligently in line with standards |\n| Confidentiality | To respect the confidentiality of information acquired through work, and not disclose it without proper authority |\n| Professional behaviour | To comply with laws and regulations and avoid conduct that discredits the profession |\n\n**Integrity** is wider than simply not lying. An accountant must not knowingly be associated with reports, returns or communications that are materially false or misleading, or that omit or obscure information so that they become misleading. Presenting a debt investment as \"cash\" in an investor presentation, for example, would breach integrity even if the statement of financial position itself is correct.\n\n**Objectivity** is threatened when the accountant has something to gain or lose from a particular reporting outcome. Profit-related bonuses, share options, earn-out arrangements and pressure from senior management are common sources.\n\n**Confidentiality** is not absolute. Disclosure is permitted or required where there is a legal or professional right or duty to disclose, where the client or employer authorises it and it is not prohibited by law, or for quality reviews and inquiries by a professional body.\n\n## Threats to compliance\n\nThe Code describes five categories of threat:\n\n- **Self-interest threat**: a financial or other interest inappropriately influences judgement, such as a bonus linked to reported profit.\n- **Self-review threat**: the accountant does not properly evaluate the results of their own previous judgement or work, such as reviewing a consolidation model they built.\n- **Advocacy threat**: the accountant promotes a position to the point that objectivity is compromised.\n- **Familiarity threat**: because of a long or close relationship, the accountant is too sympathetic to someone's interests.\n- **Intimidation threat**: the accountant is deterred from acting objectively by actual or perceived pressure, such as threats of dismissal.\n\n## Applying the conceptual framework\n\nThe Code uses a conceptual framework approach. The accountant must **identify** threats, **evaluate** whether they are at an acceptable level, and **address** them by eliminating the circumstances, applying safeguards, or declining or ending the work. Safeguards might include involving another professional to review the work, escalating the matter to those charged with governance, or seeking advice from ACCA.\n\n## Ethical conflicts and pressure\n\nWhen an accountant is pressured to act unethically, for example to recognise revenue early, the usual steps are:\n\n1. Consider the facts, the principles involved and the people affected.\n2. Raise the concern with a line manager, unless the manager is involved.\n3. Escalate to those charged with governance, such as the audit committee, following internal whistleblowing procedures.\n4. Seek independent professional advice, for example from ACCA.\n5. Consider resigning and, where permitted, disclosing the matter to an appropriate authority.\n\n> Exam tip: link each ethical issue in the scenario to a named principle or threat, then explain the consequence for users. Generic statements such as \"this is unethical\" score little.\n",
+    "check": [
+     {
+      "q": "Which principle requires an accountant not to be associated with information that is materially false or misleading?",
+      "o": [
+       "Professional behaviour",
+       "Confidentiality",
+       "Integrity",
+       "Objectivity"
+      ],
+      "a": 2,
+      "e": "Integrity requires honesty and means an accountant must not be associated with misleading information."
+     },
+     {
+      "q": "A finance director will receive a bonus if reported profit exceeds a target. Which threat does this create?",
+      "o": [
+       "Advocacy threat",
+       "Familiarity threat",
+       "Self-review threat",
+       "Self-interest threat"
+      ],
+      "a": 3,
+      "e": "A personal financial interest in the reported result creates a self-interest threat to objectivity."
+     },
+     {
+      "q": "Being warned that raising concerns will damage your career is an example of which threat?",
+      "o": [
+       "Intimidation threat",
+       "Advocacy threat",
+       "Familiarity threat",
+       "Self-review threat"
+      ],
+      "a": 0,
+      "e": "Pressure or threats that deter objective action are intimidation threats."
+     },
+     {
+      "q": "What is the usual first step when an accountant is pressured to misreport?",
+      "o": [
+       "Contact the press immediately",
+       "Raise the concern within the organisation, escalating to those charged with governance if needed",
+       "Comply and keep a private note",
+       "Resign without raising the issue"
+      ],
+      "a": 1,
+      "e": "The Code expects concerns to be raised internally first, using escalation and whistleblowing procedures."
+     },
+     {
+      "q": "When may confidential information be disclosed without breaching the Code?",
+      "o": [
+       "Only after ten years",
+       "Whenever the accountant thinks it is interesting",
+       "Where there is a legal or professional right or duty to disclose",
+       "Whenever a journalist requests it"
+      ],
+      "a": 2,
+      "e": "Disclosure is allowed where there is a legal or professional right or duty, or where authorised and not prohibited by law."
+     }
+    ]
+   },
+   {
+    "id": "L02",
+    "title": "Ethical dilemmas and consequences of unethical behaviour",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Ethical dilemmas in corporate reporting\n\nAn ethical dilemma arises when an accountant faces pressure to act in a way that conflicts with one or more fundamental principles. In SBR, dilemmas often involve:\n\n- pressure to meet profit targets, loan covenants or market expectations;\n- bonuses, share options or earn-outs linked to reported results;\n- related party transactions that are not at arm's length;\n- choices of accounting policy or estimate that flatter performance;\n- aggressive presentation of alternative performance measures;\n- sustainability claims that overstate environmental performance.\n\nThe syllabus asks you to **assess and discuss the consequences of unethical behaviour by management** in carrying out its responsibility for preparing corporate reports. Think about consequences for the entity, for stakeholders and for the individuals involved.\n\n## Consequences for the entity\n\nUnethical reporting can lead to:\n\n- **restatement** of financial statements, which signals that earlier information was unreliable;\n- **loss of investor and lender confidence**, a higher cost of capital and falling share prices;\n- **regulatory investigation, fines and sanctions**, and possible delisting;\n- **reputational damage** with customers, suppliers and employees;\n- **legal action** by shareholders or other parties who relied on misleading information.\n\n## Consequences for stakeholders\n\nStakeholders make decisions using the financial statements. If assets are overstated or liabilities hidden, investors may buy shares at too high a price, lenders may lend on terms that do not reflect the risk, and employees may make decisions about their careers based on a false picture of stability. Suppressing disclosure of a material contingent liability, for example, deprives users of information about risk.\n\n## Consequences for accountants\n\nAn accountant who knowingly prepares misleading information may face **disciplinary action by ACCA**, damage to their professional reputation, loss of employment and possible legal liability. Acting on a superior's instructions is not a defence.\n\n## Ethics and faithful representation\n\nThe Conceptual Framework says that useful information must be **relevant** and **faithfully represented**, meaning complete, neutral and free from error. Neutral reporting depends on preparers acting without bias. Ethical behaviour and faithful representation therefore go together: manipulation that stays within the letter of a standard can still breach the spirit of faithful representation and the principle of integrity.\n\n## Ethics and sustainability reporting\n\nSustainability disclosures under IFRS S1 and IFRS S2 are increasingly used by investors. Overstating environmental or social performance, sometimes called **greenwashing**, misleads stakeholders and exposes the entity to reputational, regulatory and legal consequences. The same fundamental principles apply to sustainability reporting as to financial reporting.\n\n## Structuring an answer\n\nA good ethics answer usually:\n\n1. identifies the **issue** in the scenario (for example, capitalising costs that should be expensed);\n2. explains the **correct accounting treatment** briefly, with reference to the standard;\n3. identifies the **ethical principles** threatened and the **threats** involved;\n4. discusses the **consequences** for users and the entity;\n5. recommends **actions** the accountant should take.\n",
+    "check": [
+     {
+      "q": "Which is a likely consequence for a company found to have deliberately misstated its results?",
+      "o": [
+       "An automatic improvement in credit rating",
+       "No consequence if later corrected",
+       "Exemption from audit",
+       "Loss of investor confidence, reputational damage and possible regulatory sanctions"
+      ],
+      "a": 3,
+      "e": "Unethical reporting damages trust and can lead to sanctions, restatements and higher cost of capital."
+     },
+     {
+      "q": "Why is acting on a superior's instructions not a defence for preparing misleading statements?",
+      "o": [
+       "The accountant remains responsible for complying with the fundamental principles",
+       "Because only directors can prepare accounts",
+       "Because instructions are never given in writing",
+       "Because auditors are responsible for the figures"
+      ],
+      "a": 0,
+      "e": "Each professional accountant is responsible for acting ethically, even under pressure."
+     },
+     {
+      "q": "What is greenwashing?",
+      "o": [
+       "Reducing carbon emissions",
+       "Overstating or misrepresenting environmental or social performance",
+       "Publishing audited financial statements",
+       "Investing only in renewable energy"
+      ],
+      "a": 1,
+      "e": "Greenwashing is misleading sustainability reporting, which harms stakeholders and exposes the entity to consequences."
+     },
+     {
+      "q": "How does faithful representation link to ethics?",
+      "o": [
+       "It applies only to cash flow statements",
+       "It removes the need for judgement",
+       "Neutral, complete information depends on preparers reporting without bias or manipulation",
+       "It requires deliberate understatement of assets"
+      ],
+      "a": 2,
+      "e": "Faithful representation requires completeness, neutrality and freedom from error, which depend on ethical preparation."
+     },
+     {
+      "q": "Delaying an impairment to support a share issue price is unethical mainly because:",
+      "o": [
+       "Impairments are optional",
+       "Share issues are not regulated",
+       "Only lenders use impairment information",
+       "Investors subscribing for shares would rely on misstated information"
+      ],
+      "a": 3,
+      "e": "Delaying an impairment misrepresents performance and position and can mislead investors."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "module": "B: The financial reporting framework",
+  "domain": "b",
+  "pages": [
+   {
+    "id": "L03",
+    "title": "The Conceptual Framework, objectives and limitations",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## The role of the Conceptual Framework\n\nThe **Conceptual Framework for Financial Reporting** sets out the concepts that underlie the preparation and presentation of financial statements. It helps the IASB develop IFRS Accounting Standards based on consistent concepts, and helps preparers develop consistent accounting policies when no standard applies to a transaction or a standard allows a choice of policy. It also helps all parties understand and interpret the standards.\n\nThe Conceptual Framework is **not** itself an accounting standard, and nothing in it overrides any IFRS Accounting Standard or requirement in a standard. If there is a conflict, the standard prevails.\n\nA principles-based framework is valuable when new types of transaction appear, such as digital assets or new forms of financing. IAS 8 requires management, when no standard specifically applies, to use judgement, referring first to requirements in standards dealing with similar issues and then to the Conceptual Framework.\n\n## Objective of general purpose financial reporting\n\nThe objective is to provide financial information about the reporting entity that is **useful to existing and potential investors, lenders and other creditors** in making decisions relating to providing resources to the entity. Those decisions involve buying, selling or holding equity and debt instruments, and providing or settling loans. These are the **primary users**.\n\nUsers need information to assess the **prospects for future net cash inflows** to the entity and management's **stewardship** of the entity's economic resources. To do this they need information about the entity's economic resources, claims against it, and changes in those resources and claims.\n\n## Accrual accounting and going concern\n\n**Accrual accounting** depicts the effects of transactions and events in the periods in which those effects occur, even if the resulting cash receipts and payments occur in a different period.\n\nFinancial statements are normally prepared on the **going concern** assumption, meaning the entity will continue in operation for the foreseeable future. If management intends to liquidate the entity or cease trading, or has no realistic alternative, the financial statements are prepared on a different basis and that basis is disclosed.\n\n## Limitations of financial reporting\n\nGeneral purpose financial reports do not and cannot provide all the information that users need. Users also consider information from other sources, such as general economic conditions, political events and industry outlook.\n\nOther limitations include:\n\n- reports are based to a large extent on **estimates, judgements and models** rather than exact depictions;\n- reports are largely concerned with the **past**, although past information can help predict the future;\n- the **cost constraint** means the benefits of reporting information should justify the costs of providing and using it;\n- general purpose reports are not designed to show the **value** of the entity, although they help users estimate it.\n\n## The reporting entity\n\nA reporting entity is an entity that is required, or chooses, to prepare financial statements. It can be a single entity, a portion of an entity, or a group comprising a parent and its subsidiaries. Consolidated financial statements provide information about the assets, liabilities, equity, income and expenses of the parent and its subsidiaries as a single reporting entity.\n",
+    "check": [
+     {
+      "q": "What is the main purpose of the Conceptual Framework?",
+      "o": [
+       "To assist the IASB in developing standards and help preparers develop consistent policies",
+       "To override IFRS Accounting Standards",
+       "To set tax rules",
+       "To prescribe audit procedures"
+      ],
+      "a": 0,
+      "e": "The framework provides consistent concepts for standard setting and for preparers where no standard applies."
+     },
+     {
+      "q": "Who are the primary users of general purpose financial reports?",
+      "o": [
+       "Employees only",
+       "Existing and potential investors, lenders and other creditors",
+       "Tax authorities only",
+       "Management only"
+      ],
+      "a": 1,
+      "e": "The Conceptual Framework identifies existing and potential investors, lenders and other creditors as primary users."
+     },
+     {
+      "q": "If the Conceptual Framework conflicts with an IFRS Accounting Standard:",
+      "o": [
+       "The entity chooses",
+       "The auditor decides",
+       "The standard prevails",
+       "The framework prevails"
+      ],
+      "a": 2,
+      "e": "Nothing in the Conceptual Framework overrides a standard."
+     },
+     {
+      "q": "Which is a limitation of general purpose financial reports?",
+      "o": [
+       "They cannot use past information",
+       "They are prepared only for internal use",
+       "They show the exact market value of the entity",
+       "They rely largely on estimates, judgements and models"
+      ],
+      "a": 3,
+      "e": "The framework acknowledges that much financial information is based on estimates and judgements."
+     },
+     {
+      "q": "What does accrual accounting do?",
+      "o": [
+       "Recognises the effects of transactions when they occur, not necessarily when cash is received or paid",
+       "Recognises income only when received",
+       "Recognises transactions only when cash changes hands",
+       "Measures all assets at fair value"
+      ],
+      "a": 0,
+      "e": "Accrual accounting records effects in the periods in which they occur."
+     }
+    ]
+   },
+   {
+    "id": "L04",
+    "title": "Qualitative characteristics, elements, recognition and measurement",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Qualitative characteristics\n\n**Fundamental qualitative characteristics** are **relevance** and **faithful representation**.\n\n- **Relevance**: information is relevant if it is capable of making a difference to users' decisions. It has predictive value, confirmatory value or both. **Materiality** is an entity-specific aspect of relevance: information is material if omitting, misstating or obscuring it could reasonably be expected to influence decisions that primary users make.\n- **Faithful representation**: information must be **complete**, **neutral** and **free from error**. Free from error does not mean perfectly accurate; estimates can be faithfully represented if described clearly.\n\n**Enhancing qualitative characteristics** are **comparability**, **verifiability**, **timeliness** and **understandability**. They cannot make information useful if it is irrelevant or not faithfully represented.\n\n**Prudence** is the exercise of caution when making judgements under uncertainty. It supports neutrality and does not allow deliberate understatement of assets or income, or overstatement of liabilities or expenses.\n\n## Elements of financial statements\n\n| Element | Definition |\n| --- | --- |\n| Asset | A present economic resource controlled by the entity as a result of past events |\n| Liability | A present obligation of the entity to transfer an economic resource as a result of past events |\n| Equity | The residual interest in the assets of the entity after deducting all its liabilities |\n| Income | Increases in assets, or decreases in liabilities, that result in increases in equity, other than contributions from holders of equity claims |\n| Expenses | Decreases in assets, or increases in liabilities, that result in decreases in equity, other than distributions to holders of equity claims |\n\nAn **economic resource** is a right that has the potential to produce economic benefits. The definitions no longer refer to probable flows of benefits; probability is considered at the recognition stage.\n\n## Recognition and derecognition\n\nRecognition is the process of including an item that meets the definition of an element in the financial statements. An asset or liability is recognised only if recognition provides users with **useful information**, that is relevant information and a faithful representation. Recognition may not provide useful information if it is uncertain whether an asset or liability exists, or if there is a high level of **measurement uncertainty**.\n\n**Derecognition** normally occurs when the entity loses control of all or part of a recognised asset, or no longer has a present obligation for all or part of a recognised liability.\n\n## Measurement bases\n\n- **Historical cost**: the value of the consideration given or received, adjusted for depreciation, amortisation and impairment.\n- **Current value** bases include **fair value**, **value in use** (for assets) or **fulfilment value** (for liabilities), and **current cost**.\n\n**Fair value** is the price that would be received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants at the measurement date. It is an exit price. **Current cost** is an entry value reflecting the cost of an equivalent asset at the measurement date.\n\nThe choice of measurement basis depends on which basis provides the most relevant and faithfully represented information, considering the nature of the asset or liability and how it contributes to future cash flows.\n",
+    "check": [
+     {
+      "q": "Which are the fundamental qualitative characteristics?",
+      "o": [
+       "Comparability and verifiability",
+       "Relevance and faithful representation",
+       "Timeliness and understandability",
+       "Prudence and materiality"
+      ],
+      "a": 1,
+      "e": "Relevance and faithful representation are fundamental; the others are enhancing."
+     },
+     {
+      "q": "A faithful representation is:",
+      "o": [
+       "Timely and comparable",
+       "Prudent and conservative",
+       "Complete, neutral and free from error",
+       "Precise and free from estimates"
+      ],
+      "a": 2,
+      "e": "Completeness, neutrality and freedom from error are the characteristics of faithful representation."
+     },
+     {
+      "q": "Information is material if:",
+      "o": [
+       "It exceeds 5% of profit in all cases",
+       "It appears in the notes",
+       "It relates to any related party",
+       "Omitting, misstating or obscuring it could reasonably be expected to influence users' decisions"
+      ],
+      "a": 3,
+      "e": "Materiality is an entity-specific aspect of relevance based on the decisions of primary users."
+     },
+     {
+      "q": "Which is the Conceptual Framework definition of a liability?",
+      "o": [
+       "A present obligation of the entity to transfer an economic resource as a result of past events",
+       "Any amount owed to suppliers",
+       "A probable outflow of resources",
+       "A present economic resource controlled by the entity"
+      ],
+      "a": 0,
+      "e": "A liability is a present obligation to transfer an economic resource as a result of past events."
+     },
+     {
+      "q": "When does derecognition of an asset normally occur?",
+      "o": [
+       "At every year end",
+       "When the entity loses control of all or part of the asset",
+       "When it is fully depreciated",
+       "Only when sold for cash"
+      ],
+      "a": 1,
+      "e": "Derecognition normally occurs on loss of control of all or part of a recognised asset."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "module": "C: Reporting the financial performance of a range of entities",
+  "domain": "c",
+  "pages": [
+   {
+    "id": "L05",
+    "title": "Revenue from contracts with customers (IFRS 15)",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## The five-step model\n\nIFRS 15 uses a single model for revenue from contracts with customers:\n\n1. **Identify the contract** with the customer.\n2. **Identify the performance obligations** in the contract.\n3. **Determine the transaction price**.\n4. **Allocate the transaction price** to the performance obligations.\n5. **Recognise revenue** when (or as) the entity satisfies a performance obligation.\n\nA contract exists when it has commercial substance, the parties have approved it and are committed to perform, each party's rights and payment terms can be identified, and it is **probable that the entity will collect** the consideration to which it expects to be entitled.\n\n## Performance obligations\n\nA performance obligation is a promise to transfer a distinct good or service, or a series of distinct goods or services that are substantially the same. A good or service is **distinct** if the customer can benefit from it on its own or with readily available resources, and the promise is **separately identifiable** from other promises in the contract. If promises are inputs to a combined item, such as a licence that is significantly customised by installation, they are combined into one performance obligation.\n\n## Transaction price and allocation\n\nThe transaction price is the amount of consideration the entity expects to be entitled to. **Variable consideration**, such as bonuses, penalties or refunds, is estimated using the expected value or the most likely amount. It is included only to the extent that it is **highly probable** that a significant reversal of cumulative revenue will not occur.\n\nIf a contract contains a **significant financing component**, the consideration is adjusted for the time value of money, unless the period between transfer and payment is one year or less.\n\nThe transaction price is allocated to performance obligations in proportion to their **stand-alone selling prices**.\n\n## Over time or at a point in time\n\nControl transfers **over time** if one of these applies:\n\n- the customer simultaneously receives and consumes the benefits as the entity performs;\n- the entity's performance creates or enhances an asset the customer controls; or\n- the asset has no alternative use to the entity and the entity has an enforceable right to payment for performance completed to date.\n\nProgress is measured using **output methods**, such as surveys or units delivered, or **input methods**, such as costs incurred to date compared with total expected costs.\n\n## Contract costs, modifications and contract balances\n\n**Incremental costs of obtaining a contract**, such as sales commissions, are recognised as an asset if expected to be recovered. **Costs to fulfil a contract** are capitalised if they relate directly to the contract, generate or enhance resources for future performance, and are expected to be recovered.\n\nA **contract modification** is a separate contract if it adds distinct goods or services priced at their stand-alone selling prices. Otherwise it is accounted for prospectively, as a termination of the old contract and creation of a new one, if the remaining goods are distinct, or on a **cumulative catch-up** basis if they are not.\n\nIf the customer pays before the entity performs, the entity presents a **contract liability**. If the entity performs before payment is due, it presents a **contract asset**, unless the right to consideration is unconditional, in which case it is a receivable.\n\n## Specific arrangements\n\n| Arrangement | Treatment |\n| --- | --- |\n| Sale with a right of return | Revenue only for goods not expected to be returned; refund liability; asset for right to recover goods |\n| Repurchase agreement: forward or call option | Not a sale: financing arrangement if repurchase price is at least the original price; lease if lower |\n| Repurchase agreement: put option customer is likely to exercise | Lease if repurchase price is below the original price; financing if equal or greater |\n| Consignment | Supplier keeps control until the goods are sold on or the dealer obtains control |\n| Warranty | Service-type warranty sold separately is a performance obligation; assurance-type warranty is a provision under IAS 37 |\n| Principal versus agent | Principal controls the good or service before transfer and records revenue gross; agent records the fee or commission |\n| Non-refundable upfront fees | Revenue only if they relate to a performance obligation; otherwise advance payment for future goods or services |\n",
+    "check": [
+     {
+      "q": "What is the first step of the IFRS 15 model?",
+      "o": [
+       "Allocate the transaction price",
+       "Recognise revenue",
+       "Identify the contract with the customer",
+       "Determine the transaction price"
+      ],
+      "a": 2,
+      "e": "The model starts by identifying the contract with the customer."
+     },
+     {
+      "q": "How is the transaction price allocated to performance obligations?",
+      "o": [
+       "In order of delivery",
+       "In proportion to cost",
+       "Equally",
+       "In proportion to stand-alone selling prices"
+      ],
+      "a": 3,
+      "e": "IFRS 15 allocates the transaction price based on relative stand-alone selling prices."
+     },
+     {
+      "q": "Variable consideration is included in the transaction price only to the extent that:",
+      "o": [
+       "It is highly probable that a significant reversal of cumulative revenue will not occur",
+       "It is possible",
+       "The customer has paid it",
+       "It is more likely than not the maximum is received"
+      ],
+      "a": 0,
+      "e": "IFRS 15 applies a constraint based on highly probable that a significant reversal will not occur."
+     },
+     {
+      "q": "Which indicates that control transfers over time?",
+      "o": [
+       "The customer paid a deposit",
+       "The customer simultaneously receives and consumes the benefits as the entity performs",
+       "An invoice has been issued",
+       "The contract is longer than a year"
+      ],
+      "a": 1,
+      "e": "This is one of the three over-time criteria in IFRS 15."
+     },
+     {
+      "q": "An online platform that arranges sales without controlling the goods before transfer is:",
+      "o": [
+       "A consignee recognising full sales",
+       "A principal, recognising gross revenue",
+       "An agent, recognising the commission as revenue",
+       "A lessor"
+      ],
+      "a": 2,
+      "e": "An agent does not control the specified good or service before transfer and recognises its fee or commission."
+     }
+    ]
+   },
+   {
+    "id": "L06",
+    "title": "Non-current assets: PPE, impairment, held for sale, investment property, intangibles and borrowing costs",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Property, plant and equipment (IAS 16)\n\nPPE is recognised when future economic benefits are probable and cost can be measured reliably. **Cost** includes purchase price, directly attributable costs of bringing the asset to the location and condition for use, and the initial estimate of dismantling and restoration costs. Training, opening costs and administration overheads are expensed.\n\nAfter recognition, an entity chooses the **cost model** or the **revaluation model** for each class of asset. Under the revaluation model, increases are recognised in **other comprehensive income** and accumulated in a revaluation surplus, unless they reverse a previous decrease recognised in profit or loss. Decreases are recognised in profit or loss unless they reverse a previous surplus.\n\n## Impairment (IAS 36)\n\nAn asset is impaired when its **carrying amount exceeds its recoverable amount**. Recoverable amount is the **higher** of fair value less costs of disposal and value in use. Value in use is the present value of future cash flows from continuing use and disposal.\n\nIf an individual asset does not generate largely independent cash inflows, it is tested within a **cash-generating unit**, the smallest group of assets that generates largely independent cash inflows. An impairment loss for a CGU is allocated **first to goodwill**, then pro rata to other assets.\n\nImpairment losses can be reversed if estimates change, except for **goodwill**. The reversed carrying amount cannot exceed the depreciated carrying amount that would have existed without the impairment.\n\n## Held for sale and discontinued operations (IFRS 5)\n\nA non-current asset is **held for sale** if its carrying amount will be recovered principally through sale, it is available for immediate sale in its present condition, and the sale is **highly probable**. It is measured at the **lower of carrying amount and fair value less costs to sell**, and is **not depreciated**.\n\nA **discontinued operation** is a component that has been disposed of or is held for sale and is a separate major line of business or geographical area, part of a single plan to dispose of one, or a subsidiary acquired exclusively with a view to resale. Its results are presented as a **single amount** in the statement of profit or loss.\n\n## Investment property (IAS 40)\n\nInvestment property is held to earn rentals or for capital appreciation or both. After recognition, an entity chooses the **fair value model**, with gains and losses in profit or loss, or the **cost model**. If a property has mixed use and the portions cannot be sold separately, it is investment property only if the owner-occupied portion is insignificant.\n\nWhen an owner-occupied property becomes investment property carried at fair value, IAS 16 applies up to the date of change, so an increase goes to OCI. Transfers the other way use fair value as deemed cost.\n\n## Intangible assets (IAS 38)\n\nAn intangible asset is an identifiable non-monetary asset without physical substance. It is identifiable if it is separable or arises from contractual or legal rights. **Research** costs are expensed. **Development** costs are capitalised only if all criteria are met, including technical feasibility, intention and ability to complete and use or sell the asset, probable future benefits, resources to complete, and reliable measurement. Internally generated goodwill, brands, mastheads and customer lists are not recognised.\n\nIntangibles with **finite** lives are amortised. Those with **indefinite** lives are not amortised but tested for impairment annually.\n\n## Borrowing costs (IAS 23)\n\nBorrowing costs directly attributable to the acquisition, construction or production of a **qualifying asset** are capitalised. Capitalisation begins when expenditure and borrowing costs are being incurred and activities are in progress, is **suspended** during extended periods when active development is suspended, and **ceases** when substantially all activities to prepare the asset are complete. Investment income on temporary investment of specific borrowings is deducted.\n",
+    "check": [
+     {
+      "q": "An asset is impaired when:",
+      "o": [
+       "Its fair value exceeds value in use",
+       "Its recoverable amount exceeds carrying amount",
+       "Its carrying amount exceeds fair value less costs of disposal",
+       "Its carrying amount exceeds its recoverable amount"
+      ],
+      "a": 3,
+      "e": "IAS 36 compares carrying amount with recoverable amount, the higher of fair value less costs of disposal and value in use."
+     },
+     {
+      "q": "How is an impairment loss on a CGU allocated?",
+      "o": [
+       "First to goodwill, then pro rata to other assets",
+       "Pro rata including goodwill",
+       "Only to other assets first",
+       "Entirely to the largest asset"
+      ],
+      "a": 0,
+      "e": "IAS 36 allocates CGU impairments first against goodwill."
+     },
+     {
+      "q": "Which reversal of impairment is never allowed?",
+      "o": [
+       "An impairment of a finite-life intangible",
+       "An impairment of goodwill",
+       "An impairment of plant",
+       "An impairment of a building"
+      ],
+      "a": 1,
+      "e": "Impairment losses on goodwill are not reversed."
+     },
+     {
+      "q": "How is a non-current asset held for sale measured?",
+      "o": [
+       "At the higher of carrying amount and fair value",
+       "At cost less continuing depreciation",
+       "At the lower of carrying amount and fair value less costs to sell, with no depreciation",
+       "At fair value with gains in profit or loss"
+      ],
+      "a": 2,
+      "e": "IFRS 5 uses the lower of carrying amount and fair value less costs to sell, and depreciation ceases."
+     },
+     {
+      "q": "Under the IAS 40 fair value model, changes in fair value of investment property are recognised:",
+      "o": [
+       "Directly in retained earnings",
+       "As deferred income",
+       "In OCI as a revaluation surplus",
+       "In profit or loss"
+      ],
+      "a": 3,
+      "e": "Fair value gains and losses on investment property go to profit or loss."
+     },
+     {
+      "q": "Research costs under IAS 38 are:",
+      "o": [
+       "Expensed as incurred",
+       "Deferred and amortised",
+       "Always capitalised",
+       "Capitalised if technically feasible"
+      ],
+      "a": 0,
+      "e": "Research costs are expensed; development costs may be capitalised if all criteria are met."
+     }
+    ]
+   },
+   {
+    "id": "L07",
+    "title": "Financial instruments (IFRS 9, IAS 32)",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Initial recognition and measurement\n\nFinancial assets and liabilities are initially recognised when the entity becomes party to the contractual provisions, and are measured at **fair value**. Transaction costs are added to assets, or deducted from liabilities, unless the instrument is measured at fair value through profit or loss.\n\n## Classification of financial assets\n\nClassification depends on the **business model** for managing the asset and the **contractual cash flow characteristics**.\n\n| Business model | Cash flows are SPPI | Measurement |\n| --- | --- | --- |\n| Hold to collect contractual cash flows | Yes | Amortised cost |\n| Hold to collect and sell | Yes | Fair value through OCI (debt) |\n| Any other, including trading | Any | Fair value through profit or loss |\n| Any | No, fails SPPI | Fair value through profit or loss |\n\n**SPPI** means solely payments of principal and interest on the principal outstanding.\n\n**Equity instruments** are measured at FVTPL. An entity may make an **irrevocable election** at initial recognition to present changes in fair value in OCI, but gains and losses are never reclassified to profit or loss. The election is not available for equity held for trading.\n\n## Financial liabilities\n\nMost financial liabilities are measured at **amortised cost** using the effective interest method. Liabilities held for trading, derivatives, and those designated under the fair value option are measured at FVTPL. For liabilities designated at FVTPL, the change in fair value due to **own credit risk** is presented in OCI, unless that would create or enlarge an accounting mismatch.\n\n## Derecognition and reclassification\n\nA financial asset is derecognised when the contractual rights to cash flows expire, or it is transferred and substantially all risks and rewards pass, or control is lost. If the entity sells receivables but guarantees the buyer against credit losses, it retains the risks and the receivables stay on the statement of financial position, with the proceeds recognised as a liability.\n\nFinancial assets are **reclassified** only when the entity changes its business model, which is expected to be rare. Financial liabilities are not reclassified.\n\n## Derivatives and hedge accounting\n\nA **derivative** has a value that changes in response to an underlying variable, needs little or no initial investment, and is settled at a future date. Derivatives are measured at FVTPL unless designated in a hedge.\n\nHedge accounting is optional and requires formal designation and documentation, an **economic relationship** between the hedged item and the hedging instrument, and that credit risk does not dominate.\n\n- **Fair value hedge**: gains and losses on the hedging instrument and on the hedged item for the hedged risk are both recognised in profit or loss.\n- **Cash flow hedge**: the effective portion of the gain or loss on the hedging instrument goes to OCI in the cash flow hedge reserve; the ineffective portion goes to profit or loss.\n- **Net investment hedge**: accounted for similarly to a cash flow hedge.\n\n## Impairment: expected credit losses\n\nIFRS 9 uses an **expected credit loss** model.\n\n- **General approach**: if credit risk has not increased significantly since initial recognition, the allowance equals **12-month expected credit losses**. If credit risk has increased significantly, or the asset is credit-impaired, the allowance equals **lifetime expected credit losses**.\n- **Simplified approach**: for trade receivables without a significant financing component, the allowance is always lifetime expected credit losses.\n- **Purchased or originated credit-impaired assets**: interest revenue uses the **credit-adjusted effective interest rate** applied to amortised cost.\n",
+    "check": [
+     {
+      "q": "A debt instrument held to collect contractual cash flows that are solely payments of principal and interest is measured at:",
+      "o": [
+       "Cost less impairment",
+       "Amortised cost",
+       "FVTPL",
+       "FVOCI"
+      ],
+      "a": 1,
+      "e": "Hold-to-collect business model plus SPPI cash flows gives amortised cost."
+     },
+     {
+      "q": "Equity investments are normally measured at:",
+      "o": [
+       "Cost in all cases",
+       "FVOCI with recycling",
+       "Fair value through profit or loss, unless an irrevocable FVOCI election is made",
+       "Amortised cost"
+      ],
+      "a": 2,
+      "e": "Equity instruments are at FVTPL by default, with an irrevocable election for FVOCI without recycling."
+     },
+     {
+      "q": "Financial assets may be reclassified only when:",
+      "o": [
+       "Fair value changes",
+       "Management wants lower volatility",
+       "Every year end",
+       "The entity changes its business model for managing them"
+      ],
+      "a": 3,
+      "e": "IFRS 9 permits reclassification only on a change in business model."
+     },
+     {
+      "q": "In a cash flow hedge, the effective portion of the hedging instrument's gain or loss is recognised:",
+      "o": [
+       "In other comprehensive income",
+       "Directly in retained earnings",
+       "In share capital",
+       "In profit or loss"
+      ],
+      "a": 0,
+      "e": "The effective portion goes to OCI in the cash flow hedge reserve."
+     },
+     {
+      "q": "If credit risk on a financial asset has increased significantly since initial recognition, the loss allowance is:",
+      "o": [
+       "12-month expected credit losses",
+       "Lifetime expected credit losses",
+       "Zero",
+       "The full carrying amount"
+      ],
+      "a": 1,
+      "e": "A significant increase in credit risk moves the allowance to lifetime expected credit losses."
+     },
+     {
+      "q": "For trade receivables without a significant financing component, IFRS 9 requires:",
+      "o": [
+       "The general approach starting at 12-month ECL",
+       "The incurred loss model",
+       "The simplified approach, with lifetime expected credit losses",
+       "No impairment"
+      ],
+      "a": 2,
+      "e": "The simplified approach always measures the allowance at lifetime expected credit losses."
+     }
+    ]
+   },
+   {
+    "id": "L08",
+    "title": "Leases (IFRS 16)",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Identifying a lease\n\nA contract is, or contains, a lease if it **conveys the right to control the use of an identified asset** for a period of time in exchange for consideration. An asset is identified if it is explicitly or implicitly specified and the supplier has no **substantive substitution right**. A substitution right is substantive only if the supplier can practically substitute an alternative asset and would benefit economically from doing so.\n\nThe customer controls the use if it has the right to obtain substantially all the economic benefits from use and the right to direct how and for what purpose the asset is used.\n\n## Lessee accounting\n\nAt the commencement date, the lessee recognises a **right-of-use asset** and a **lease liability**.\n\nThe **lease liability** is the present value of lease payments not paid at commencement, discounted using the interest rate implicit in the lease if readily determinable, otherwise the lessee's incremental borrowing rate. Lease payments include fixed payments, variable payments that depend on an index or rate, amounts expected under residual value guarantees, and purchase or termination payments if reasonably certain.\n\nThe **right-of-use asset** comprises:\n\n- the initial lease liability;\n- lease payments made at or before commencement, less incentives received;\n- initial direct costs; and\n- estimated dismantling, removal and restoration costs.\n\nAfterwards, the liability increases for interest and decreases for payments. The right-of-use asset is usually depreciated over the shorter of the lease term and useful life, unless ownership transfers.\n\n## Exemptions\n\nLessees may elect not to apply the recognition requirements to **short-term leases** (12 months or less, with no purchase option) and leases of **low-value assets**. Payments are expensed on a straight-line or other systematic basis.\n\n## Remeasurement and modifications\n\nThe lease liability is remeasured when there is a change in the lease term, a change in the assessment of a purchase option, or a change in amounts expected under a residual value guarantee or in an index or rate. A lease **modification** is a change in scope or consideration that was not part of the original terms. It is accounted for as a **separate lease** if it adds the right to use one or more underlying assets and the price increases by an amount commensurate with the stand-alone price. Otherwise the liability is remeasured, with an adjustment to the right-of-use asset.\n\n## Lessor accounting\n\nLessors classify leases as **finance leases**, which transfer substantially all risks and rewards of ownership, or **operating leases**. In a finance lease the lessor derecognises the asset and recognises a receivable equal to the net investment in the lease. In an operating lease the lessor keeps the asset and recognises lease income, usually straight line.\n\nAn intermediate lessor classifies a **sublease** by reference to the right-of-use asset arising from the head lease.\n\n## Sale and leaseback\n\nIf the transfer is a **sale** under IFRS 15, the seller-lessee measures the right-of-use asset at the proportion of the previous carrying amount relating to the right of use retained, and recognises only the gain or loss relating to the rights transferred to the buyer-lessor.\n\nIf the transfer is **not a sale**, the seller-lessee continues to recognise the asset and recognises a financial liability for the proceeds.\n",
+    "check": [
+     {
+      "q": "A contract contains a lease if it:",
+      "o": [
+       "Transfers legal title at the end",
+       "Lasts more than 12 months",
+       "Has fixed payments",
+       "Conveys the right to control the use of an identified asset for a period of time in exchange for consideration"
+      ],
+      "a": 3,
+      "e": "IFRS 16 defines a lease by reference to control of the use of an identified asset."
+     },
+     {
+      "q": "The lease liability is initially measured at:",
+      "o": [
+       "The present value of unpaid lease payments",
+       "Fair value of the asset",
+       "The cash price of the asset",
+       "Total undiscounted payments"
+      ],
+      "a": 0,
+      "e": "The lease liability is the present value of lease payments not paid at commencement."
+     },
+     {
+      "q": "Which leases may a lessee exempt from recognition?",
+      "o": [
+       "All property leases",
+       "Short-term leases and leases of low-value assets",
+       "Related party leases",
+       "Leases with variable payments"
+      ],
+      "a": 1,
+      "e": "IFRS 16 allows exemptions for short-term leases and low-value asset leases."
+     },
+     {
+      "q": "A lessor classifies a lease as a finance lease when:",
+      "o": [
+       "The lease is longer than five years",
+       "Payments are fixed",
+       "It transfers substantially all the risks and rewards incidental to ownership",
+       "The lessee is a related party"
+      ],
+      "a": 2,
+      "e": "Lessor classification depends on whether substantially all risks and rewards of ownership transfer."
+     },
+     {
+      "q": "If a sale and leaseback transfer is not a sale under IFRS 15, the seller-lessee:",
+      "o": [
+       "Derecognises the asset and records a gain",
+       "Records a right-of-use asset",
+       "Records revenue",
+       "Keeps the asset and recognises a financial liability for the proceeds"
+      ],
+      "a": 3,
+      "e": "If there is no sale, the transaction is accounted for as a financing arrangement."
+     }
+    ]
+   },
+   {
+    "id": "L09",
+    "title": "Employee benefits, income taxes and share-based payment",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Employee benefits (IAS 19)\n\n**Short-term employee benefits**, such as wages, bonuses and paid annual leave, are recognised as an expense as the employee renders service. For **accumulating paid absences**, such as holiday that can be carried forward, a liability is recognised for the expected cost of unused entitlement.\n\n**Defined contribution plans**: the employer's obligation is limited to the contributions payable. Contributions are expensed as the employee provides service, with a liability for unpaid amounts.\n\n**Defined benefit plans**: the entity bears the risk that benefits cost more than expected. The liability or asset is measured as:\n\n- the present value of the **defined benefit obligation**, measured using the projected unit credit method; less\n- the **fair value of plan assets**.\n\nIn profit or loss, the entity recognises **current service cost**, **past service cost** (including gains and losses on curtailments), gains and losses on **settlements**, and **net interest** on the net defined benefit liability or asset.\n\n**Remeasurements**, including actuarial gains and losses and the return on plan assets excluding amounts included in net interest, are recognised in **other comprehensive income** and are not reclassified to profit or loss.\n\nIf the plan is in surplus, the net asset is limited to the **asset ceiling**: the present value of economic benefits available as refunds from the plan or reductions in future contributions.\n\n**Termination benefits** are recognised at the earlier of when the entity can no longer withdraw the offer and when it recognises related restructuring costs under IAS 37.\n\n## Income taxes (IAS 12)\n\nIAS 12 accounts for **current tax** and **deferred tax**. Deferred tax arises from **temporary differences** between the carrying amount of an asset or liability and its tax base.\n\n- **Taxable temporary differences** give rise to deferred tax liabilities.\n- **Deductible temporary differences** give rise to deferred tax assets.\n\nDeferred tax assets are recognised only to the extent that it is **probable** that taxable profit will be available against which they can be used. The same applies to unused tax losses and credits.\n\n**Initial recognition exemption**: deferred tax is not recognised on the initial recognition of an asset or liability in a transaction that is not a business combination and affects neither accounting profit nor taxable profit. In a **business combination**, deferred tax is recognised on fair value adjustments, and affects goodwill.\n\nDeferred tax is measured using tax rates **enacted or substantively enacted** by the reporting date that are expected to apply when the difference reverses. Deferred tax is **not discounted**, and is presented as non-current.\n\n## Share-based payment (IFRS 2)\n\n**Equity-settled** share-based payments with employees are measured at the **fair value of the equity instruments at grant date**. The expense is recognised over the **vesting period**, based on the number of instruments expected to vest, with a credit to equity.\n\n**Cash-settled** share-based payments are measured at the **fair value of the liability** at each reporting date and at settlement, with changes in fair value recognised in profit or loss.\n\n**Vesting conditions**:\n\n- **Service conditions** and **non-market performance conditions**, such as remaining employed or meeting a profit target, are reflected by adjusting the number of instruments expected to vest. If they are not met, the cumulative expense is reversed.\n- **Market conditions**, such as a target share price, are reflected in the grant-date fair value. The expense is not reversed if the market condition is not met, provided other vesting conditions are met.\n",
+    "check": [
+     {
+      "q": "Contributions to a defined contribution plan are:",
+      "o": [
+       "Expensed as the employee provides service",
+       "Recognised in OCI",
+       "Held as an asset until retirement",
+       "Measured using the projected unit credit method"
+      ],
+      "a": 0,
+      "e": "The employer's obligation is limited to contributions payable, which are expensed as service is provided."
+     },
+     {
+      "q": "Remeasurements of a net defined benefit liability are recognised:",
+      "o": [
+       "In profit or loss",
+       "In other comprehensive income, without later reclassification to profit or loss",
+       "As deferred income",
+       "Directly in retained earnings"
+      ],
+      "a": 1,
+      "e": "IAS 19 requires remeasurements to be recognised in OCI."
+     },
+     {
+      "q": "The asset ceiling is:",
+      "o": [
+       "The fair value of plan assets",
+       "The maximum tax-deductible contribution",
+       "The present value of refunds from the plan or reductions in future contributions",
+       "The defined benefit obligation"
+      ],
+      "a": 2,
+      "e": "A surplus is limited to the asset ceiling."
+     },
+     {
+      "q": "A deferred tax asset is recognised:",
+      "o": [
+       "In full always",
+       "Never",
+       "Only when agreed by the tax authority",
+       "To the extent that it is probable that taxable profit will be available"
+      ],
+      "a": 3,
+      "e": "IAS 12 restricts deferred tax assets to amounts recoverable from probable future taxable profits."
+     },
+     {
+      "q": "Equity-settled share-based payments to employees are measured at:",
+      "o": [
+       "The grant-date fair value of the equity instruments",
+       "Intrinsic value at exercise",
+       "Fair value of services at settlement",
+       "Fair value at each reporting date"
+      ],
+      "a": 0,
+      "e": "IFRS 2 measures equity-settled employee awards at grant-date fair value."
+     },
+     {
+      "q": "Cash-settled share-based payments are remeasured:",
+      "o": [
+       "Only at settlement",
+       "At each reporting date, with changes in profit or loss",
+       "In OCI",
+       "Never after grant date"
+      ],
+      "a": 1,
+      "e": "Cash-settled liabilities are remeasured to fair value at each reporting date."
+     }
+    ]
+   },
+   {
+    "id": "L10",
+    "title": "Provisions, events after the reporting period and other reporting issues",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Provisions (IAS 37)\n\nA **provision** is a liability of uncertain timing or amount. It is recognised when:\n\n- the entity has a **present obligation**, legal or constructive, as a result of a past event;\n- an outflow of economic benefits is **probable**; and\n- a **reliable estimate** can be made.\n\nAn **obligating event** is one that leaves the entity no realistic alternative but to settle. A board decision alone does not create an obligation; there must be a legal obligation or a valid expectation raised in others.\n\n**Measurement**: the best estimate of the expenditure required to settle the obligation. If the effect of the time value of money is material, the provision is discounted.\n\n## Specific provisions\n\n- **Restructuring**: recognise only when there is a detailed formal plan and the entity has raised a valid expectation in those affected, by starting implementation or announcing the main features. Only direct expenditure necessarily entailed by the restructuring is included, not retraining or relocation of continuing operations.\n- **Onerous contracts**: the unavoidable cost is the lower of the cost of fulfilling the contract and the penalties from not fulfilling it. Before recognising a provision, impairment of assets dedicated to the contract is recognised.\n- **Environmental provisions**: recognise where there is a legal obligation or a constructive obligation from published policies or past practice, including estimated restoration costs.\n- **Future operating losses**: never provided for, because there is no present obligation.\n\n## Contingencies\n\nA **contingent liability** is a possible obligation, or a present obligation that fails the probable or reliable estimate criteria. It is **not recognised** but is **disclosed** unless the outflow is remote.\n\nA **contingent asset** is recognised only when the inflow is **virtually certain**. If probable, it is disclosed.\n\n## Events after the reporting period (IAS 10)\n\n**Adjusting events** provide evidence of conditions that existed at the reporting date, such as the settlement of a court case confirming an obligation, or the bankruptcy of a customer. **Non-adjusting events** indicate conditions that arose after the reporting date, such as a fall in investment values, a business combination or announcing a plan to discontinue an operation. Material non-adjusting events are disclosed.\n\nIf management decides after the reporting date to liquidate or cease trading, the financial statements are **not** prepared on a going concern basis.\n\n## Other reporting issues\n\n**Government grants (IAS 20)** are recognised when there is reasonable assurance that conditions will be met and the grant received. Grants related to assets may be presented as **deferred income** or deducted from the asset's carrying amount. Grants related to income are presented as income or deducted from the related expense.\n\n**Accounting policies, estimates and errors (IAS 8)**: policies change only if required by a standard or if the change gives reliable and more relevant information; voluntary changes are applied retrospectively. Changes in estimates are applied **prospectively**. Material prior period errors are corrected **retrospectively**.\n\n**Going concern**: management assesses the entity's ability to continue as a going concern, and discloses material uncertainties that may cast significant doubt.\n\n**Related parties (IAS 24)**: related parties include parents, subsidiaries, associates, joint ventures, key management personnel and close family members. Relationships between a parent and subsidiaries are disclosed regardless of whether transactions occurred. Providers of finance and major customers are not related parties merely because of their dealings.\n\n**IFRS for SMEs**: simplifications include amortising goodwill and indefinite-lived intangibles, and expensing borrowing costs and development costs.\n",
+    "check": [
+     {
+      "q": "A provision is recognised when there is a present obligation from a past event and:",
+      "o": [
+       "An outflow is possible",
+       "Management intends to spend money",
+       "An outflow is probable and can be estimated reliably",
+       "An outflow is remote"
+      ],
+      "a": 2,
+      "e": "IAS 37 requires a present obligation, probable outflow and reliable estimate."
+     },
+     {
+      "q": "A contingent liability is:",
+      "o": [
+       "Neither recognised nor disclosed",
+       "Recognised and disclosed always",
+       "Recognised as a provision",
+       "Not recognised but disclosed unless the outflow is remote"
+      ],
+      "a": 3,
+      "e": "Contingent liabilities are disclosed unless remote."
+     },
+     {
+      "q": "A contingent asset is recognised when the inflow is:",
+      "o": [
+       "Virtually certain",
+       "Expected by management",
+       "Probable",
+       "Possible"
+      ],
+      "a": 0,
+      "e": "Contingent assets are recognised only when virtually certain."
+     },
+     {
+      "q": "Settlement after the reporting date of a court case confirming an obligation at the year end is:",
+      "o": [
+       "A non-adjusting event",
+       "An adjusting event",
+       "Ignored",
+       "A prior period error"
+      ],
+      "a": 1,
+      "e": "It confirms conditions that existed at the reporting date."
+     },
+     {
+      "q": "A change in accounting estimate is applied:",
+      "o": [
+       "As a prior period error",
+       "Directly in equity",
+       "Prospectively",
+       "Retrospectively"
+      ],
+      "a": 2,
+      "e": "IAS 8 applies changes in estimates prospectively."
+     },
+     {
+      "q": "Under the IFRS for SMEs Standard, borrowing costs and development costs are:",
+      "o": [
+       "Borrowing costs expensed, development capitalised",
+       "Both capitalised",
+       "Borrowing costs capitalised, development expensed",
+       "Both expensed as incurred"
+      ],
+      "a": 3,
+      "e": "The IFRS for SMEs Standard requires both to be expensed."
+     }
+    ]
+   },
+   {
+    "id": "L11",
+    "title": "Fair value (IFRS 13) and presentation and disclosure (IFRS 18)",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Fair value measurement (IFRS 13)\n\n**Fair value** is the price that would be received to sell an asset or paid to transfer a liability in an **orderly transaction between market participants** at the measurement date. It is an exit price, not a forced sale price, and is based on market participants' assumptions.\n\nFor non-financial assets, fair value reflects the use of the asset in its **highest and best use** by market participants. The **principal market** is the market with the greatest volume and level of activity; if there is none, the **most advantageous market** is used.\n\n## Fair value hierarchy\n\n| Level | Inputs |\n| --- | --- |\n| Level 1 | Quoted prices in active markets for identical assets or liabilities |\n| Level 2 | Observable inputs other than Level 1 quoted prices, such as quoted prices for similar assets or interest rates |\n| Level 3 | Unobservable inputs, such as the entity's own assumptions in a valuation model |\n\nThe hierarchy gives priority to Level 1 inputs. IFRS 13 requires disclosures about the levels used, and extra disclosures for Level 3 measurements.\n\n## IFRS 18 Presentation and Disclosure in Financial Statements\n\n**IFRS 18** replaces IAS 1 and is effective for annual periods beginning on or after **1 January 2027**. It is examinable in ACCA SBR, and IAS 1 is no longer on the examinable documents list. Many requirements of IAS 1, such as going concern, current and non-current classification, and fair presentation, are carried forward.\n\n## Categories in the statement of profit or loss\n\nIFRS 18 requires income and expenses to be classified into five categories:\n\n1. **Operating**\n2. **Investing**\n3. **Financing**\n4. **Income taxes**\n5. **Discontinued operations**\n\nThe **operating** category is the default. **Investing** includes income and expenses from assets that generate returns individually and largely independently of other resources, such as interest and dividends on investments, and rental income from investment property. **Financing** includes income and expenses on liabilities arising from transactions that involve only the raising of finance, such as interest on bank loans, and interest on other liabilities, such as unwinding of discounts.\n\nIt also requires two new subtotals: **operating profit** and **profit or loss before financing and income taxes**.\n\n## Aggregation, disaggregation and disclosure\n\nIFRS 18 sets out principles for grouping and separating information in the primary statements and notes, so that useful information is not obscured. It also strengthens requirements on how operating expenses are analysed, by nature or by function.\n\n## Management-defined performance measures\n\nA **management-defined performance measure (MPM)** is a subtotal of income and expenses that:\n\n- is used in **public communications outside the financial statements**;\n- communicates management's view of an aspect of financial performance; and\n- is **not listed in IFRS 18** or specifically required by IFRS Accounting Standards.\n\nExamples include adjusted profit or adjusted operating profit. Subtotals required by IFRS, non-financial measures and ratios such as return on equity are not MPMs.\n\nEntities must disclose MPMs in a **single note**, explaining why each measure is useful and how it is calculated, and provide a **reconciliation** to the most directly comparable subtotal in IFRS 18 or required by IFRS, including the income tax and NCI effect of each reconciling item.\n",
+    "check": [
+     {
+      "q": "Fair value under IFRS 13 is:",
+      "o": [
+       "The price to sell an asset or transfer a liability in an orderly transaction between market participants at the measurement date",
+       "The value in use",
+       "A forced sale price",
+       "The price paid to acquire an asset"
+      ],
+      "a": 0,
+      "e": "Fair value is an exit price between market participants."
+     },
+     {
+      "q": "Level 1 inputs are:",
+      "o": [
+       "Unobservable inputs",
+       "Quoted prices in active markets for identical assets or liabilities",
+       "Historic cost",
+       "Other observable inputs"
+      ],
+      "a": 1,
+      "e": "Level 1 inputs are quoted prices in active markets for identical items."
+     },
+     {
+      "q": "IFRS 18 replaces which standard?",
+      "o": [
+       "IFRS 15",
+       "IAS 7",
+       "IAS 1",
+       "IAS 8"
+      ],
+      "a": 2,
+      "e": "IFRS 18 Presentation and Disclosure in Financial Statements replaces IAS 1."
+     },
+     {
+      "q": "Which subtotals does IFRS 18 introduce?",
+      "o": [
+       "Adjusted operating profit and underlying profit",
+       "Gross profit and EBITDA",
+       "Profit before tax and total comprehensive income",
+       "Operating profit and profit before financing and income taxes"
+      ],
+      "a": 3,
+      "e": "IFRS 18 requires operating profit and profit before financing and income taxes."
+     },
+     {
+      "q": "Interest expense on a bank loan used to fund operations is classified under IFRS 18 as:",
+      "o": [
+       "Financing",
+       "Discontinued operations",
+       "Operating",
+       "Investing"
+      ],
+      "a": 0,
+      "e": "Interest on liabilities that involve only the raising of finance is in the financing category."
+     },
+     {
+      "q": "Where are management-defined performance measures disclosed under IFRS 18?",
+      "o": [
+       "Only in management commentary",
+       "In a single note, with a reconciliation to the most directly comparable IFRS subtotal",
+       "Only in investor presentations",
+       "In the statement of changes in equity"
+      ],
+      "a": 1,
+      "e": "IFRS 18 requires MPM disclosures in a single note with reconciliations."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "module": "D: Financial statements of groups of entities",
+  "domain": "d",
+  "pages": [
+   {
+    "id": "L12",
+    "title": "Business combinations, goodwill and non-controlling interests (IFRS 3, IFRS 10)",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Control (IFRS 10)\n\nAn investor controls an investee when it has **power** over the investee, **exposure or rights to variable returns**, and the **ability to use its power to affect those returns**. Power usually comes from voting rights, but an investor can have power with less than a majority of voting rights if its holding is large relative to the size and dispersion of other holdings. This is **de facto control**.\n\n## Is it a business combination?\n\nIFRS 3 applies when an acquirer obtains **control of a business**. A business is an integrated set of activities and assets that must include, at a minimum, an **input** and a **substantive process** that together significantly contribute to the ability to create **outputs**. An optional **concentration test** can identify an acquisition that is not a business, where substantially all of the fair value of the gross assets acquired is concentrated in a single asset or group of similar assets. Acquiring assets that are not a business is accounted for as an asset acquisition, with no goodwill.\n\nThe **acquirer** is the entity that obtains control of the acquiree. The **acquisition date** is the date control is obtained.\n\n## The acquisition method\n\n1. Identify the acquirer.\n2. Determine the acquisition date.\n3. Recognise and measure the identifiable assets acquired, liabilities assumed and any non-controlling interest.\n4. Recognise and measure goodwill or a gain from a bargain purchase.\n\n**Consideration transferred** is measured at acquisition-date fair value. It can include cash, assets, equity issued and **contingent consideration**, which is recognised at fair value at the acquisition date.\n\n**Acquisition-related costs**, such as professional fees, are **expensed**, except costs of issuing debt or equity.\n\n## Identifiable assets and liabilities\n\nIdentifiable assets acquired and liabilities assumed are measured at **acquisition-date fair value**, with limited exceptions such as income taxes, employee benefits, share-based payment and leases. **Intangible assets** such as brands, customer relationships and licences are recognised separately from goodwill if they are separable or arise from contractual or legal rights, even if the acquiree did not recognise them. The assembled workforce is not recognised separately.\n\n**Contingent liabilities** of the acquiree are recognised if they are present obligations from past events and fair value can be measured reliably, even if an outflow is not probable.\n\n## Non-controlling interests and goodwill\n\nNCI at acquisition can be measured, for each business combination, either:\n\n- at **fair value** (the full goodwill method); or\n- at the **NCI's proportionate share** of the acquiree's identifiable net assets.\n\nGoodwill = consideration transferred + NCI + fair value of any previously held interest - fair value of identifiable net assets.\n\nIf the result is negative, after reassessing the identification and measurement of the items, the excess is a **gain on a bargain purchase**, recognised in profit or loss.\n\nGoodwill is **not amortised**. It is tested for **impairment annually**, and impairment losses on goodwill are not reversed.\n",
+    "check": [
+     {
+      "q": "Under IFRS 10, control requires power over the investee, exposure to variable returns and:",
+      "o": [
+       "Ownership of more than 50% in all cases",
+       "The right to appoint one director",
+       "The ability to use power to affect those returns",
+       "Significant influence"
+      ],
+      "a": 2,
+      "e": "IFRS 10 defines control using three elements."
+     },
+     {
+      "q": "A business must include at least:",
+      "o": [
+       "Employees and premises",
+       "A separate legal entity",
+       "Goodwill",
+       "An input and a substantive process that together significantly contribute to creating outputs"
+      ],
+      "a": 3,
+      "e": "IFRS 3 requires an input and a substantive process."
+     },
+     {
+      "q": "Identifiable assets and liabilities acquired in a business combination are measured at:",
+      "o": [
+       "Acquisition-date fair value, with limited exceptions",
+       "Value in use",
+       "Historical cost",
+       "Carrying amounts in the acquiree's books"
+      ],
+      "a": 0,
+      "e": "IFRS 3 uses acquisition-date fair value."
+     },
+     {
+      "q": "Acquisition-related costs such as professional fees are:",
+      "o": [
+       "Capitalised as an intangible",
+       "Expensed as incurred, except costs of issuing debt or equity",
+       "Added to goodwill",
+       "Included in consideration"
+      ],
+      "a": 1,
+      "e": "IFRS 3 requires acquisition-related costs to be expensed."
+     },
+     {
+      "q": "At acquisition, NCI may be measured:",
+      "o": [
+       "Only at fair value",
+       "Only at proportionate share",
+       "At fair value or at its proportionate share of identifiable net assets",
+       "At nil"
+      ],
+      "a": 2,
+      "e": "IFRS 3 allows either method for each business combination."
+     },
+     {
+      "q": "After initial recognition, goodwill is:",
+      "o": [
+       "Written off to equity",
+       "Amortised over up to 20 years",
+       "Revalued annually",
+       "Not amortised but tested for impairment at least annually"
+      ],
+      "a": 3,
+      "e": "Goodwill is subject to annual impairment testing."
+     }
+    ]
+   },
+   {
+    "id": "L13",
+    "title": "Consolidation procedures and changes in ownership",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Preparing consolidated financial statements\n\nConsolidated financial statements combine the financial statements of the parent and its subsidiaries, presenting them as a **single economic entity**. The basic procedures are:\n\n- add together like items of assets, liabilities, equity, income and expenses;\n- eliminate the parent's investment in each subsidiary against the parent's share of equity, recognising goodwill;\n- recognise **non-controlling interests** in net assets and profit or loss;\n- eliminate **intragroup balances, transactions, income and expenses in full**;\n- adjust for **fair value** uplifts at acquisition, including extra depreciation;\n- make adjustments for uniform accounting policies and reporting dates where needed.\n\n## Intragroup trading and unrealised profit\n\nWhen one group company sells goods to another at a profit and some goods remain unsold at the year end, the unrealised profit is eliminated from inventory:\n\n> Dr Cost of sales (or retained earnings)  Cr Inventory\n\nThe elimination is made **in full**, regardless of the NCI percentage. If the **seller is the subsidiary**, the adjustment reduces the subsidiary's profit, so the **NCI's share** is reduced. If the seller is the parent, the NCI is not affected.\n\nSimilar adjustments apply to unrealised profits on intragroup transfers of non-current assets, which are adjusted through depreciation as well.\n\n## Consolidated retained earnings\n\nConsolidated retained earnings include:\n\n- the parent's retained earnings; plus\n- the parent's share of each subsidiary's **post-acquisition** retained earnings;\n- less consolidation adjustments, such as the parent's share of unrealised profit, additional depreciation on fair values, and impairment of goodwill.\n\n## Step acquisitions\n\nWhen an investment becomes a subsidiary in stages, the previously held interest is **remeasured to fair value at the acquisition date**, and the gain or loss is recognised in **profit or loss**. The fair value is included in the goodwill calculation.\n\n## Changes in ownership without loss of control\n\nPurchases or sales of shares in a subsidiary that **do not result in loss of control** are accounted for as **equity transactions**. NCI is adjusted to reflect the change in ownership, and any difference between the consideration and the adjustment to NCI is recognised in **equity attributable to the owners of the parent**. Goodwill is not recalculated and no gain or loss is recognised in profit or loss.\n\n## Loss of control\n\nWhen a parent loses control of a subsidiary, it:\n\n- derecognises the subsidiary's assets, liabilities and NCI;\n- recognises any retained investment at **fair value**;\n- reclassifies to profit or loss amounts previously recognised in OCI, where required;\n- recognises the resulting **gain or loss in profit or loss**.\n\nA retained interest may then be accounted for as an associate, joint venture or financial asset.\n",
+    "check": [
+     {
+      "q": "Intragroup balances and transactions are eliminated:",
+      "o": [
+       "In full",
+       "To the extent of the parent's ownership",
+       "Not at all",
+       "Only for wholly-owned subsidiaries"
+      ],
+      "a": 0,
+      "e": "Intragroup items are eliminated in full on consolidation."
+     },
+     {
+      "q": "A subsidiary sells goods to its parent and some remain in inventory. The unrealised profit elimination:",
+      "o": [
+       "Reduces only the parent's profit",
+       "Reduces the subsidiary's profit and the NCI's share",
+       "Increases inventory",
+       "Is not required"
+      ],
+      "a": 1,
+      "e": "When the subsidiary is the seller, the adjustment affects the subsidiary's profit and therefore NCI."
+     },
+     {
+      "q": "Consolidated retained earnings include:",
+      "o": [
+       "All of the subsidiaries' retained earnings including pre-acquisition",
+       "Only the parent's own retained earnings",
+       "The parent's share of subsidiaries' post-acquisition retained earnings, after consolidation adjustments",
+       "The NCI's share of post-acquisition profits"
+      ],
+      "a": 2,
+      "e": "Only the parent's share of post-acquisition profits is included."
+     },
+     {
+      "q": "In a business combination achieved in stages, the previously held interest is:",
+      "o": [
+       "Written off to goodwill",
+       "Remeasured through OCI",
+       "Kept at cost",
+       "Remeasured to fair value, with the gain or loss in profit or loss"
+      ],
+      "a": 3,
+      "e": "IFRS 3 requires remeasurement to fair value through profit or loss."
+     },
+     {
+      "q": "A purchase of additional shares in a subsidiary after control is obtained is:",
+      "o": [
+       "An equity transaction, with no goodwill adjustment",
+       "A new business combination",
+       "An increase in share capital",
+       "A disposal"
+      ],
+      "a": 0,
+      "e": "Changes in ownership without loss of control are equity transactions."
+     },
+     {
+      "q": "When control of a subsidiary is lost, any retained investment is measured at:",
+      "o": [
+       "Previous carrying amount",
+       "Fair value at the date control is lost",
+       "Nil",
+       "Share of net assets"
+      ],
+      "a": 1,
+      "e": "The retained interest is recognised at fair value, and the gain or loss is in profit or loss."
+     }
+    ]
+   },
+   {
+    "id": "L14",
+    "title": "Associates, joint arrangements and foreign currency (IAS 28, IFRS 11, IAS 21)",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Associates and significant influence (IAS 28)\n\n**Significant influence** is the power to participate in the financial and operating policy decisions of the investee without control or joint control. A holding of **20% or more** of the voting power is presumed to give significant influence unless it can be clearly demonstrated otherwise.\n\nIn consolidated financial statements, associates and joint ventures are accounted for using the **equity method**. The investment is recognised at cost and then adjusted for the investor's share of post-acquisition profit or loss and OCI, less distributions received. The investor's share of the associate's profit is shown as a single line in the consolidated statement of profit or loss.\n\nUnrealised profits on transactions between the group and an associate are eliminated **to the extent of the investor's interest**. The investment is tested for impairment as a single asset under IAS 36.\n\n## Joint arrangements (IFRS 11)\n\nA **joint arrangement** is one in which two or more parties have **joint control**, meaning the contractually agreed sharing of control, where decisions about relevant activities require unanimous consent.\n\n| Type | Rights | Accounting |\n| --- | --- | --- |\n| Joint operation | Rights to the assets and obligations for the liabilities | Recognise share of assets, liabilities, revenue and expenses |\n| Joint venture | Rights to the net assets | Equity method |\n\nClassification depends on the structure, legal form, contractual terms and other facts and circumstances.\n\n## Foreign currency transactions (IAS 21)\n\nThe **functional currency** is the currency of the primary economic environment in which the entity operates. Transactions are recorded at the **spot rate** at the transaction date, or an average rate if it is a reasonable approximation.\n\nAt the reporting date:\n\n- **monetary items** are translated at the **closing rate**;\n- **non-monetary items at historical cost** are translated at the historical rate;\n- **non-monetary items at fair value** are translated at the rate when fair value was measured.\n\nExchange differences on monetary items are recognised in **profit or loss**, except for monetary items that form part of a **net investment in a foreign operation**, which are recognised in OCI in the consolidated financial statements.\n\n## Translating foreign operations\n\nFor consolidation, the assets and liabilities of a foreign operation are translated at the **closing rate**, and income and expenses at the **rates at the dates of the transactions** or an average rate. Exchange differences are recognised in **OCI** and accumulated in a separate component of equity, often called the translation reserve. On **disposal** of the foreign operation, the cumulative exchange differences are **reclassified to profit or loss**.\n\nGoodwill and fair value adjustments arising on acquisition of a foreign operation are treated as assets and liabilities of the foreign operation and translated at the closing rate.\n",
+    "check": [
+     {
+      "q": "Significant influence is presumed at a holding of:",
+      "o": [
+       "Exactly 50%",
+       "More than 50%",
+       "20% or more of the voting power",
+       "Less than 5%"
+      ],
+      "a": 2,
+      "e": "IAS 28 presumes significant influence at 20% or more unless demonstrated otherwise."
+     },
+     {
+      "q": "Associates are accounted for in consolidated financial statements using:",
+      "o": [
+       "Proportional consolidation",
+       "Full consolidation",
+       "Cost always",
+       "The equity method"
+      ],
+      "a": 3,
+      "e": "IAS 28 requires the equity method."
+     },
+     {
+      "q": "A joint arrangement where parties have rights to the assets and obligations for the liabilities is:",
+      "o": [
+       "A joint operation",
+       "A joint venture",
+       "An associate",
+       "A subsidiary"
+      ],
+      "a": 0,
+      "e": "Joint operations give rights to assets and obligations for liabilities."
+     },
+     {
+      "q": "Foreign currency monetary items are translated at the reporting date at:",
+      "o": [
+       "The settlement rate",
+       "The closing rate",
+       "The average rate",
+       "The historical rate"
+      ],
+      "a": 1,
+      "e": "Monetary items are translated at the closing rate."
+     },
+     {
+      "q": "Exchange differences on translating a foreign operation are recognised:",
+      "o": [
+       "In share capital",
+       "In profit or loss each period",
+       "In OCI and accumulated in equity until disposal",
+       "Against goodwill"
+      ],
+      "a": 2,
+      "e": "Translation differences on foreign operations go to OCI."
+     },
+     {
+      "q": "On disposal of a foreign operation, cumulative exchange differences in equity are:",
+      "o": [
+       "Written off against goodwill",
+       "Transferred to share capital",
+       "Left in equity",
+       "Reclassified to profit or loss"
+      ],
+      "a": 3,
+      "e": "The cumulative amount is reclassified to profit or loss on disposal."
+     }
+    ]
+   },
+   {
+    "id": "L15",
+    "title": "Group cash flows, separate financial statements, exemptions and IFRS 19",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Consolidated statement of cash flows\n\nThe consolidated statement of cash flows follows the principles of **IAS 7**, with group-specific adjustments.\n\n- Cash paid to **acquire a subsidiary** is presented as an **investing** cash flow, **net of cash and cash equivalents acquired**.\n- Cash received on **disposal of a subsidiary** is presented as an investing cash flow, net of cash disposed of.\n- **Dividends paid to non-controlling interests** are **financing** cash flows.\n- **Dividends received from associates** are usually operating or investing cash flows, and the share of profit of associates is eliminated in arriving at operating cash flows when using the indirect method.\n- Acquisitions and disposals also require adjustments for assets and liabilities brought in or removed, so that only cash movements are shown.\n\n## Discontinued operations and subsidiaries held for resale\n\nA subsidiary acquired **exclusively with a view to subsequent disposal** is classified as held for sale if the IFRS 5 criteria are met, and it meets the definition of a **discontinued operation**. It is still consolidated, but its assets and liabilities are presented separately as held for sale, and its results as a discontinued operation.\n\n## Separate financial statements (IAS 27)\n\nSeparate financial statements are those presented by a parent, or an investor with joint control or significant influence, in which investments are accounted for on the basis of the direct equity interest. Under IAS 27, investments in subsidiaries, joint ventures and associates in separate financial statements may be accounted for:\n\n- at **cost**;\n- in accordance with **IFRS 9**; or\n- using the **equity method**.\n\nDividends from subsidiaries are recognised in profit or loss in the parent's separate financial statements when the right to receive them is established.\n\n## Exemptions from consolidation\n\nUnder IFRS 10, a parent need not present consolidated financial statements if all of the following apply:\n\n- it is a wholly-owned subsidiary, or a partially-owned subsidiary whose other owners have been informed and do not object;\n- its debt or equity is not publicly traded and it is not in the process of issuing instruments in public markets;\n- its ultimate or any intermediate parent produces consolidated financial statements available for public use that comply with IFRS Accounting Standards.\n\nInvestment entities are required to measure subsidiaries at fair value through profit or loss rather than consolidating them, subject to exceptions.\n\n## IFRS 19 Subsidiaries without Public Accountability: Disclosures\n\n**IFRS 19** permits eligible subsidiaries to apply IFRS Accounting Standards with **reduced disclosure requirements**. A subsidiary is eligible if it does not have public accountability and its ultimate or intermediate parent produces consolidated financial statements available for public use that comply with IFRS Accounting Standards.\n\nIFRS 19 does **not** change recognition, measurement or presentation requirements. It reduces disclosures, for example in areas such as financial instruments and related parties. This is different from the IFRS for SMEs Standard, which also changes some recognition and measurement requirements.\n\n## Disclosure of interests in other entities (IFRS 12)\n\nIFRS 12 requires disclosures that help users evaluate the nature of, and risks associated with, interests in subsidiaries, joint arrangements, associates and unconsolidated structured entities, and the effects of those interests on the financial statements.\n",
+    "check": [
+     {
+      "q": "Cash paid to acquire a subsidiary is presented in the consolidated statement of cash flows as:",
+      "o": [
+       "An investing outflow, net of cash acquired",
+       "Excluded",
+       "A financing outflow",
+       "An operating outflow"
+      ],
+      "a": 0,
+      "e": "Cash flows from obtaining control are investing activities, net of cash acquired."
+     },
+     {
+      "q": "Dividends paid to non-controlling interests are presented as:",
+      "o": [
+       "Eliminated",
+       "Financing cash outflows",
+       "Investing cash inflows",
+       "Operating cash outflows"
+      ],
+      "a": 1,
+      "e": "Dividends to NCI are payments to providers of finance to the group."
+     },
+     {
+      "q": "In separate financial statements, IAS 27 allows investments in subsidiaries to be accounted for:",
+      "o": [
+       "Only by the equity method",
+       "Only at fair value",
+       "At cost, in accordance with IFRS 9, or using the equity method",
+       "Only by consolidation"
+      ],
+      "a": 2,
+      "e": "IAS 27 permits these three methods."
+     },
+     {
+      "q": "Which is a condition for the IFRS 10 exemption from consolidation?",
+      "o": [
+       "Subsidiaries are profitable",
+       "There are fewer than ten subsidiaries",
+       "The parent is listed",
+       "The parent is a wholly-owned or partially-owned subsidiary whose other owners do not object"
+      ],
+      "a": 3,
+      "e": "Intermediate parents may be exempt if conditions including ownership and availability of the parent's consolidated statements are met."
+     },
+     {
+      "q": "IFRS 19 allows eligible subsidiaries to:",
+      "o": [
+       "Apply IFRS recognition and measurement with reduced disclosures",
+       "Avoid preparing financial statements",
+       "Exclude themselves from consolidation",
+       "Change IFRS recognition requirements"
+      ],
+      "a": 0,
+      "e": "IFRS 19 reduces disclosures only."
+     },
+     {
+      "q": "A subsidiary acquired exclusively with a view to resale is:",
+      "o": [
+       "Measured at cost",
+       "Classified as held for sale and presented as a discontinued operation, if IFRS 5 criteria are met",
+       "Excluded from consolidation",
+       "Accounted for as an associate"
+      ],
+      "a": 1,
+      "e": "Such subsidiaries meet the definition of a discontinued operation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "module": "E: Interpret financial and non-financial information for different stakeholders",
+  "domain": "e",
+  "pages": [
+   {
+    "id": "L16",
+    "title": "Analysing performance for different stakeholders",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Stakeholder perspectives\n\nSyllabus area E asks you to interpret financial and non-financial information for **different stakeholders**. Each group has different interests:\n\n| Stakeholder | Typical focus |\n| --- | --- |\n| Shareholders and investors | Profitability, returns, growth, EPS, dividends |\n| Lenders | Liquidity, solvency, gearing, interest cover, cash generation |\n| Employees | Stability, profitability, ability to pay wages and pensions |\n| Suppliers | Liquidity and ability to pay |\n| Customers | Going concern and continuity of supply |\n| Regulators and the public | Compliance, sustainability and social impact |\n\n## Ratio analysis\n\nCommon ratios include:\n\n- **Profitability**: gross margin, operating margin, return on capital employed.\n- **Liquidity**: current ratio, quick ratio, receivables and payables days, inventory days.\n- **Solvency**: gearing, interest cover.\n- **Investor ratios**: earnings per share, dividend cover, price/earnings ratio.\n\nRatios are most useful when **compared** with prior periods, budgets and similar entities. They should be interpreted alongside the notes, accounting policies and narrative information.\n\n## Warning signs\n\nAnalysts look for signs that reported performance may not reflect underlying performance, such as:\n\n- profits rising while **operating cash flow falls**;\n- receivables or inventory days increasing sharply;\n- changes in accounting policy or estimates that improve results;\n- heavy use of **alternative performance measures** that exclude recurring costs;\n- factoring of receivables or sale and leaseback arrangements;\n- related party transactions.\n\n## Non-financial information\n\nNon-financial indicators, such as customer satisfaction, employee turnover, safety and environmental performance, can help stakeholders understand the drivers of future performance and sustainability. Section E also considers the quality of **management commentary**, which should be balanced, complete and consistent with the financial statements.\n\n## Approach to an SBR analysis question\n\n1. Identify the **stakeholder** and what they need to know.\n2. Calculate a **small number of relevant ratios** and compare them.\n3. Explain what the movements mean, using the scenario.\n4. Comment on **limitations**, such as different accounting policies, one-off items or missing information.\n5. Draw a conclusion from the stakeholder's perspective.\n",
+    "check": [
+     {
+      "q": "Which stakeholder is most likely to focus on gearing and interest cover?",
+      "o": [
+       "Employees assessing training",
+       "Tax authorities assessing VAT",
+       "Lenders",
+       "Customers"
+      ],
+      "a": 2,
+      "e": "Lenders focus on the ability to service and repay debt."
+     },
+     {
+      "q": "Ratios are most useful when:",
+      "o": [
+       "Calculated without reading the notes",
+       "Viewed in isolation",
+       "Compared with statutory benchmarks only",
+       "Compared over time and with similar entities"
+      ],
+      "a": 3,
+      "e": "Comparisons reveal trends and relative performance."
+     },
+     {
+      "q": "Profits rising while operating cash flow falls may suggest:",
+      "o": [
+       "Profits are not converting into cash, for example due to rising receivables",
+       "The company is certainly stronger",
+       "Revenue recognition must be correct",
+       "There is no liquidity risk"
+      ],
+      "a": 0,
+      "e": "Divergence between profit and cash flow can indicate working capital strain or aggressive recognition."
+     },
+     {
+      "q": "Non-financial indicators are useful because they:",
+      "o": [
+       "Are always audited",
+       "Can give insight into drivers of future performance and sustainability",
+       "Must appear in profit or loss",
+       "Replace financial statements"
+      ],
+      "a": 1,
+      "e": "Non-financial information complements financial information."
+     },
+     {
+      "q": "When answering an analysis question, you should:",
+      "o": [
+       "List every ratio possible",
+       "Only describe the figures",
+       "Interpret the figures from the stakeholder's perspective in the scenario",
+       "Ignore the scenario"
+      ],
+      "a": 2,
+      "e": "SBR rewards application to the stakeholder and scenario."
+     }
+    ]
+   },
+   {
+    "id": "L17",
+    "title": "Earnings per share, segments and quality of reporting",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Earnings per share (IAS 33)\n\nIAS 33 applies to entities whose ordinary shares or potential ordinary shares are traded in a public market, and entities issuing such shares.\n\n**Basic EPS** = profit or loss attributable to ordinary equity holders of the parent / weighted average number of ordinary shares outstanding.\n\nAdjustments to the weighted average number of shares:\n\n- **Bonus issue** or share split: treated as if it occurred at the beginning of the earliest period presented; comparatives are restated.\n- **Rights issue**: includes a bonus element, so earlier periods are adjusted by the bonus fraction.\n- **Shares issued at full market price**: included from the date consideration is receivable, weighted by time.\n\n**Diluted EPS** adjusts profit and the number of shares for **dilutive potential ordinary shares**, such as convertible debt, convertible preference shares and share options. Options are dilutive if they are in the money; the assumed proceeds are treated as used to buy back shares at average market price.\n\nEPS can rise because of a share buy-back funded by debt, even if performance has not improved, so investors should consider gearing and underlying profit.\n\n## Alternative performance measures\n\nEntities often present measures such as adjusted or underlying profit. These are not defined by IFRS, so definitions vary and comparability can suffer. Under **IFRS 18**, management-defined performance measures used in public communications must be disclosed in a single note with a reconciliation to the most comparable IFRS subtotal.\n\n## Operating segments (IFRS 8)\n\nIFRS 8 uses the **management approach**. Operating segments are components:\n\n- that engage in business activities from which they earn revenues and incur expenses;\n- whose results are regularly reviewed by the **chief operating decision maker**; and\n- for which discrete financial information is available.\n\nA segment is **reportable** if it meets any 10% threshold:\n\n- reported revenue, including intersegment revenue, is 10% or more of combined revenue of all segments;\n- its profit or loss is 10% or more of the greater of combined profits of profitable segments or combined losses of loss-making segments; or\n- its assets are 10% or more of combined assets.\n\nIf total external revenue of reportable segments is less than 75% of the entity's revenue, additional segments are reported. Segment information helps investors assess the risks and returns of different parts of the business.\n\n## Quality of reporting for investors\n\nFactors affecting quality include:\n\n- **management bias** in policies and estimates;\n- **transparency** of disclosures, including judgements and estimation uncertainty;\n- consistency and comparability over time;\n- the balance of narrative reporting, including management commentary;\n- sustainability disclosures under IFRS S1 and IFRS S2, which provide information about risks and opportunities that could affect cash flows, access to finance or cost of capital.\n",
+    "check": [
+     {
+      "q": "Basic EPS is calculated as:",
+      "o": [
+       "Profit divided by closing shares",
+       "Total comprehensive income divided by shares issued",
+       "Profit before tax divided by year-end shares",
+       "Profit attributable to ordinary equity holders of the parent divided by the weighted average number of ordinary shares"
+      ],
+      "a": 3,
+      "e": "IAS 33 defines basic EPS this way."
+     },
+     {
+      "q": "A bonus issue is treated in EPS as if it occurred:",
+      "o": [
+       "At the beginning of the earliest period presented",
+       "It is ignored",
+       "On the date of issue",
+       "At the end of the period"
+      ],
+      "a": 0,
+      "e": "Bonus issues are applied retrospectively to all periods presented."
+     },
+     {
+      "q": "Diluted EPS reflects:",
+      "o": [
+       "Earnings before discontinued operations",
+       "The effect of dilutive potential ordinary shares",
+       "Only bonus issues",
+       "Preference dividends received"
+      ],
+      "a": 1,
+      "e": "Diluted EPS includes dilutive potential ordinary shares."
+     },
+     {
+      "q": "Operating segments under IFRS 8 are identified based on:",
+      "o": [
+       "Auditor choice",
+       "Geography only",
+       "Components reviewed by the chief operating decision maker",
+       "Legal entities"
+      ],
+      "a": 2,
+      "e": "IFRS 8 uses the management approach."
+     },
+     {
+      "q": "A segment meets the revenue threshold if its revenue is at least:",
+      "o": [
+       "50% of group revenue",
+       "25% of group revenue",
+       "5% of group revenue",
+       "10% of combined revenue of all operating segments"
+      ],
+      "a": 3,
+      "e": "The quantitative thresholds are 10%."
+     },
+     {
+      "q": "Alternative performance measures can reduce comparability because:",
+      "o": [
+       "They are not defined by IFRS and may be calculated differently",
+       "They exclude all recurring items by definition",
+       "They must be on the face of profit or loss",
+       "They are always audited"
+      ],
+      "a": 0,
+      "e": "Lack of standard definitions reduces comparability."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "module": "F: The impact of changes and potential changes in accounting regulation",
+  "domain": "f",
+  "pages": [
+   {
+    "id": "L18",
+    "title": "New standards and contemporary issues",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## Adoption of new standards\n\nSyllabus area F asks you to **appraise the accounting implications of adopting new accounting standards**. When a standard is issued or revised, consider:\n\n- the **effective date** and whether early adoption is permitted;\n- **transition requirements**, including whether retrospective application is required and any reliefs;\n- the effect on recognition, measurement, presentation and disclosure;\n- the effect on key performance measures, covenants and stakeholder perceptions.\n\nIAS 8 requires an entity that has not applied a new standard that has been **issued but is not yet effective** to disclose that fact, and **known or reasonably estimable information** relevant to assessing the possible impact.\n\n**IFRS 18** is effective for periods beginning on or after 1 January 2027. **IFRS 19** is effective for periods beginning on or after 1 January 2027. Both are examinable in ACCA SBR for 2026/27.\n\n## Contemporary issues\n\nThe syllabus also asks you to evaluate and apply existing standards to contemporary issues such as **digital assets**, **natural disasters**, **climate change** and **global events**.\n\n### Digital assets\n\nThere is no specific IFRS standard for cryptocurrencies. The IFRS Interpretations Committee concluded that holdings of cryptocurrency are **intangible assets under IAS 38**, unless held for sale in the ordinary course of business, when **IAS 2** applies. Cryptocurrency is not cash. Under IAS 38, the cost model or, if an active market exists, the revaluation model may be used.\n\n### Climate change\n\nClimate change can affect:\n\n- **useful lives and residual values** of assets (IAS 16, IAS 38);\n- **impairment indicators** and cash flow forecasts (IAS 36);\n- **provisions** for environmental obligations (IAS 37);\n- **fair values** (IFRS 13);\n- **going concern** assessments;\n- inventory valuation.\n\nEntities should consider whether climate-related assumptions are consistent with other information they report, and disclose significant judgements.\n\n### Natural disasters and global events\n\nA disaster occurring **after the reporting date** is a **non-adjusting event** under IAS 10, disclosed if material. Global events such as pandemics can increase **estimation uncertainty** in impairment, expected credit losses, going concern and fair value, and may require additional disclosures.\n\n## Linking to ethics\n\nContemporary issues often involve judgement. Ethical behaviour requires preparers to use unbiased assumptions and transparent disclosure, even where the outcome is unfavourable.\n",
+    "check": [
+     {
+      "q": "When a new standard has been issued but is not yet effective, IAS 8 requires disclosure of:",
+      "o": [
+       "Only favourable impacts",
+       "Known or reasonably estimable information relevant to assessing its possible impact",
+       "Restated current figures",
+       "Nothing until it is effective"
+      ],
+      "a": 1,
+      "e": "IAS 8 requires disclosure about standards issued but not yet effective."
+     },
+     {
+      "q": "IFRS 18 is effective for annual periods beginning on or after:",
+      "o": [
+       "1 January 2023",
+       "1 January 2025",
+       "1 January 2027",
+       "1 January 2030"
+      ],
+      "a": 2,
+      "e": "IFRS 18 applies from 1 January 2027."
+     },
+     {
+      "q": "Cryptocurrency held as a long-term investment is typically accounted for as:",
+      "o": [
+       "Cash",
+       "Inventory in all cases",
+       "A financial asset under IFRS 9",
+       "An intangible asset under IAS 38"
+      ],
+      "a": 3,
+      "e": "The IFRS Interpretations Committee concluded cryptocurrency holdings are intangible assets, unless held for sale in the ordinary course of business."
+     },
+     {
+      "q": "Climate regulation that shortens the life of a plant may require:",
+      "o": [
+       "A revision of useful life and consideration of impairment",
+       "Immediate held-for-sale classification",
+       "Treatment as a prior period error",
+       "No change"
+      ],
+      "a": 0,
+      "e": "Changes in expected use affect useful lives and may indicate impairment."
+     },
+     {
+      "q": "A natural disaster after the reporting date is:",
+      "o": [
+       "A prior period error",
+       "A non-adjusting event, disclosed if material",
+       "Ignored",
+       "An adjusting event"
+      ],
+      "a": 1,
+      "e": "It reflects conditions arising after the reporting date."
+     }
+    ]
+   },
+   {
+    "id": "L19",
+    "title": "IFRS Sustainability Disclosure Standards and ESRS",
+    "learnUrl": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/strategic-business-reporting/syllabus-and-study-guide.html",
+    "body": "\n## The ISSB and sustainability reporting\n\nThe **International Sustainability Standards Board (ISSB)** issued **IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information** and **IFRS S2 Climate-related Disclosures**. Both are examinable in ACCA SBR.\n\n## IFRS S1\n\nThe objective of IFRS S1 is to require disclosure of information about **sustainability-related risks and opportunities** that is useful to **primary users** in making decisions about providing resources to the entity.\n\nKey points:\n\n- **Conceptual foundations**: fair presentation, materiality, reporting entity and connected information. Materiality uses the same definition as IFRS Accounting Standards.\n- **Core content**: **governance**, **strategy**, **risk management**, and **metrics and targets**, consistent with the TCFD recommendations.\n- **Timing and location**: disclosures are reported at the **same time** as the related financial statements and cover the **same reporting entity**.\n- **Judgements, uncertainties and errors**: entities disclose significant judgements and information about measurement uncertainty, and correct errors in line with IAS 8 principles.\n\n## IFRS S2\n\nIFRS S2 requires disclosure of information about **climate-related risks and opportunities** that could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital over the short, medium or long term.\n\nClimate-related risks are:\n\n- **physical risks**, such as extreme weather events or longer-term shifts in climate patterns; and\n- **transition risks**, arising from the transition to a lower-carbon economy, such as policy, legal, technology or market changes.\n\nIFRS S2 requires disclosure of:\n\n- **Scope 1, Scope 2 and Scope 3** greenhouse gas emissions;\n- **climate resilience**, assessed using climate-related **scenario analysis**;\n- climate-related targets and transition plans.\n\n## Comparing ISSB standards and ESRS\n\nFor SBR-INT, knowledge of the **high-level differences** between the ISSB standards and the **European Sustainability Reporting Standards (ESRS)** is examinable.\n\n| Aspect | ISSB (IFRS S1 and S2) | ESRS |\n| --- | --- | --- |\n| Materiality | Financial materiality, focused on primary users | Double materiality: financial materiality and impact materiality |\n| Target users | Investors, lenders and other creditors | A broader range of stakeholders |\n| Scope | Sustainability-related financial information | Wide range of environmental, social and governance topics |\n| Sector disclosures | Industry-based guidance | Sector-specific standards planned |\n\n**Impact materiality** considers the entity's impacts on people and the environment, even if they do not affect the entity financially. A pollution impact that does not affect the entity's cash flows may therefore be disclosed under ESRS but not required by the ISSB standards.\n\n## Usefulness for stakeholders\n\nSustainability disclosures help investors understand risks and opportunities that may not yet be reflected in the financial statements, supporting better decisions. The ethical principles of integrity and objectivity apply equally to sustainability reporting.\n",
+    "check": [
+     {
+      "q": "The objective of IFRS S1 is to require disclosure of:",
+      "o": [
+       "A replacement for financial statements",
+       "Environmental provisions",
+       "Sustainability-related risks and opportunities useful to primary users",
+       "Carbon emissions as assets"
+      ],
+      "a": 2,
+      "e": "IFRS S1 focuses on sustainability-related risks and opportunities for primary users."
+     },
+     {
+      "q": "The four core content areas in IFRS S1 are:",
+      "o": [
+       "Materiality, prudence, comparability, timeliness",
+       "Planning, doing, checking, acting",
+       "Revenue, expenses, assets and liabilities",
+       "Governance, strategy, risk management, and metrics and targets"
+      ],
+      "a": 3,
+      "e": "IFRS S1 uses the TCFD's four pillars."
+     },
+     {
+      "q": "IFRS S2 requires disclosure of greenhouse gas emissions in:",
+      "o": [
+       "Scope 1, Scope 2 and Scope 3",
+       "Scope 1 only",
+       "Regulated emissions only",
+       "Direct emissions only"
+      ],
+      "a": 0,
+      "e": "IFRS S2 requires all three scopes."
+     },
+     {
+      "q": "Climate-related risks under IFRS S2 are classified as:",
+      "o": [
+       "Current and non-current risks",
+       "Physical risks and transition risks",
+       "Operational risks only",
+       "Financial and non-financial risks"
+      ],
+      "a": 1,
+      "e": "IFRS S2 distinguishes physical and transition risks."
+     },
+     {
+      "q": "A key difference between ESRS and the ISSB standards is that:",
+      "o": [
+       "There are no differences",
+       "ESRS focus only on shareholders",
+       "ESRS apply double materiality, while the ISSB standards focus on financial materiality",
+       "The ISSB standards apply double materiality"
+      ],
+      "a": 2,
+      "e": "ESRS use double materiality including impact materiality."
+     }
+    ]
+   }
+  ]
+ }
+]
