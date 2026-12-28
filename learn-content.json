@@ -45,10 +45,10 @@
      {
       "q": "What is the usual first step when an accountant is pressured to misreport?",
       "o": [
-       "Contact the press immediately",
+       "Contact the financial press immediately, because public disclosure is the required first response to pressure to misreport",
        "Raise the concern within the organisation, escalating to those charged with governance if needed",
-       "Comply and keep a private note",
-       "Resign without raising the issue"
+       "Comply with the instruction and keep a private note of the concern in case a later investigation takes place",
+       "Resign without raising the issue internally, because remaining in post would associate the accountant with the misreporting"
       ],
       "a": 1,
       "e": "The Code expects concerns to be raised internally first, using escalation and whistleblowing procedures."
@@ -56,10 +56,10 @@
      {
       "q": "When may confidential information be disclosed without breaching the Code?",
       "o": [
-       "Only after ten years",
-       "Whenever the accountant thinks it is interesting",
+       "Only after ten years, because the duty of confidentiality then expires",
+       "Whenever the accountant thinks the information would be useful to others",
        "Where there is a legal or professional right or duty to disclose",
-       "Whenever a journalist requests it"
+       "Whenever a journalist requests the information from the accountant"
       ],
       "a": 2,
       "e": "Disclosure is allowed where there is a legal or professional right or duty, or where authorised and not prohibited by law."
@@ -75,9 +75,9 @@
      {
       "q": "Which is a likely consequence for a company found to have deliberately misstated its results?",
       "o": [
-       "An automatic improvement in credit rating",
-       "No consequence if later corrected",
-       "Exemption from audit",
+       "An automatic improvement in credit rating, because restated results are treated by lenders as more reliable",
+       "No consequence if the misstatement is later corrected, because users rely only on the latest published figures",
+       "Exemption from future audit, because a company that has restated its results is treated as lower audit risk",
        "Loss of investor confidence, reputational damage and possible regulatory sanctions"
       ],
       "a": 3,
@@ -87,9 +87,9 @@
       "q": "Why is acting on a superior's instructions not a defence for preparing misleading statements?",
       "o": [
        "The accountant remains responsible for complying with the fundamental principles",
-       "Because only directors can prepare accounts",
-       "Because instructions are never given in writing",
-       "Because auditors are responsible for the figures"
+       "Because only directors prepare accounts, so following instructions removes the duty",
+       "Because such instructions are never written, so unethical conduct cannot be proved",
+       "Because auditors, not the accountant, are responsible for the published figures"
       ],
       "a": 0,
       "e": "Each professional accountant is responsible for acting ethically, even under pressure."
@@ -97,10 +97,10 @@
      {
       "q": "What is greenwashing?",
       "o": [
-       "Reducing carbon emissions",
+       "Reducing carbon emissions through genuine operational improvements",
        "Overstating or misrepresenting environmental or social performance",
-       "Publishing audited financial statements",
-       "Investing only in renewable energy"
+       "Publishing audited financial statements with sustainability notes",
+       "Investing surplus cash only in renewable energy projects"
       ],
       "a": 1,
       "e": "Greenwashing is misleading sustainability reporting, which harms stakeholders and exposes the entity to consequences."
@@ -108,10 +108,10 @@
      {
       "q": "How does faithful representation link to ethics?",
       "o": [
-       "It applies only to cash flow statements",
-       "It removes the need for judgement",
+       "It applies only to cash flow statements, so ethical issues arise only when cash movements are reported",
+       "It removes the need for judgement, so ethical conflicts cannot arise once the figures have been calculated",
        "Neutral, complete information depends on preparers reporting without bias or manipulation",
-       "It requires deliberate understatement of assets"
+       "It requires deliberate understatement of assets, which is treated as an ethical duty of prudence in reporting"
       ],
       "a": 2,
       "e": "Faithful representation requires completeness, neutrality and freedom from error, which depend on ethical preparation."
@@ -119,9 +119,9 @@
      {
       "q": "Delaying an impairment to support a share issue price is unethical mainly because:",
       "o": [
-       "Impairments are optional",
-       "Share issues are not regulated",
-       "Only lenders use impairment information",
+       "Impairments are optional, so delay until after the share issue is permitted",
+       "Share issues are unregulated, so ethics do not apply to subscribing investors",
+       "Only lenders use impairment data, so share subscribers are unaffected",
        "Investors subscribing for shares would rely on misstated information"
       ],
       "a": 3,
@@ -145,9 +145,9 @@
       "q": "What is the main purpose of the Conceptual Framework?",
       "o": [
        "To assist the IASB in developing standards and help preparers develop consistent policies",
-       "To override IFRS Accounting Standards",
-       "To set tax rules",
-       "To prescribe audit procedures"
+       "To override IFRS Accounting Standards whenever the Conceptual Framework and a standard appear to conflict",
+       "To set the tax rules that entities must apply when measuring taxable profit and current tax",
+       "To prescribe the audit procedures that must be performed on general purpose financial statements"
       ],
       "a": 0,
       "e": "The framework provides consistent concepts for standard setting and for preparers where no standard applies."
@@ -155,10 +155,10 @@
      {
       "q": "Who are the primary users of general purpose financial reports?",
       "o": [
-       "Employees only",
+       "Employees only, because reports are prepared mainly for the workforce",
        "Existing and potential investors, lenders and other creditors",
-       "Tax authorities only",
-       "Management only"
+       "Tax authorities only, because reports exist mainly for tax assessment",
+       "Management only, because internal users are the primary users"
       ],
       "a": 1,
       "e": "The Conceptual Framework identifies existing and potential investors, lenders and other creditors as primary users."
@@ -189,9 +189,9 @@
       "q": "What does accrual accounting do?",
       "o": [
        "Recognises the effects of transactions when they occur, not necessarily when cash is received or paid",
-       "Recognises income only when received",
-       "Recognises transactions only when cash changes hands",
-       "Measures all assets at fair value"
+       "Recognises income only when cash is received, so that profit equals the net cash inflow for the period",
+       "Recognises transactions only when cash changes hands, which is the basis required by the Conceptual Framework",
+       "Measures all assets at fair value at each reporting date, because accrual accounting is current-value measurement"
       ],
       "a": 0,
       "e": "Accrual accounting records effects in the periods in which they occur."
@@ -229,9 +229,9 @@
      {
       "q": "Information is material if:",
       "o": [
-       "It exceeds 5% of profit in all cases",
-       "It appears in the notes",
-       "It relates to any related party",
+       "It exceeds 5% of profit in all cases, because the Conceptual Framework sets a fixed quantitative materiality threshold",
+       "It appears in the notes, because any item disclosed in the notes is material to primary users by definition",
+       "It relates to any related party, because all related party transactions are material regardless of size or nature",
        "Omitting, misstating or obscuring it could reasonably be expected to influence users' decisions"
       ],
       "a": 3,
@@ -241,9 +241,9 @@
       "q": "Which is the Conceptual Framework definition of a liability?",
       "o": [
        "A present obligation of the entity to transfer an economic resource as a result of past events",
-       "Any amount owed to suppliers",
-       "A probable outflow of resources",
-       "A present economic resource controlled by the entity"
+       "Any amount owed to suppliers at the reporting date, because trade payables are the only items that are liabilities",
+       "A probable outflow of economic resources, because probability is part of the definition of a liability",
+       "A present economic resource controlled by the entity as a result of past events"
       ],
       "a": 0,
       "e": "A liability is a present obligation to transfer an economic resource as a result of past events."
@@ -251,10 +251,10 @@
      {
       "q": "When does derecognition of an asset normally occur?",
       "o": [
-       "At every year end",
+       "At every year end, as part of the annual reporting cycle",
        "When the entity loses control of all or part of the asset",
-       "When it is fully depreciated",
-       "Only when sold for cash"
+       "When fully depreciated, because the carrying amount is then zero",
+       "Only when sold for cash, because other disposals are ignored"
       ],
       "a": 1,
       "e": "Derecognition normally occurs on loss of control of all or part of a recognised asset."
@@ -287,9 +287,9 @@
      {
       "q": "How is the transaction price allocated to performance obligations?",
       "o": [
-       "In order of delivery",
-       "In proportion to cost",
-       "Equally",
+       "In the order of delivery to the customer",
+       "In proportion to the cost of each obligation",
+       "Equally, regardless of relative stand-alone value",
        "In proportion to stand-alone selling prices"
       ],
       "a": 3,
@@ -299,9 +299,9 @@
       "q": "Variable consideration is included in the transaction price only to the extent that:",
       "o": [
        "It is highly probable that a significant reversal of cumulative revenue will not occur",
-       "It is possible",
-       "The customer has paid it",
-       "It is more likely than not the maximum is received"
+       "It is possible that the variable amount will be received, using the IAS 37 contingent-asset threshold",
+       "The customer has already paid it, because unpaid variable consideration is always excluded from the price",
+       "It is more likely than not that the maximum variable amount specified in the contract will be received"
       ],
       "a": 0,
       "e": "IFRS 15 applies a constraint based on highly probable that a significant reversal will not occur."
@@ -309,10 +309,10 @@
      {
       "q": "Which indicates that control transfers over time?",
       "o": [
-       "The customer paid a deposit",
+       "The customer paid a deposit, because payment in advance shows that control has already transferred over time",
        "The customer simultaneously receives and consumes the benefits as the entity performs",
-       "An invoice has been issued",
-       "The contract is longer than a year"
+       "An invoice has been issued for work to date, because invoicing is the IFRS 15 test for transfer over time",
+       "The contract is longer than a year, because IFRS 15 treats contracts over twelve months as over-time contracts"
       ],
       "a": 1,
       "e": "This is one of the three over-time criteria in IFRS 15."
@@ -320,10 +320,10 @@
      {
       "q": "An online platform that arranges sales without controlling the goods before transfer is:",
       "o": [
-       "A consignee recognising full sales",
-       "A principal, recognising gross revenue",
+       "A consignee recognising full sales as its own revenue",
+       "A principal, recognising the gross sales as revenue",
        "An agent, recognising the commission as revenue",
-       "A lessor"
+       "A lessor transferring a right-of-use asset to the customer"
       ],
       "a": 2,
       "e": "An agent does not control the specified good or service before transfer and recognises its fee or commission."
@@ -351,9 +351,9 @@
       "q": "How is an impairment loss on a CGU allocated?",
       "o": [
        "First to goodwill, then pro rata to other assets",
-       "Pro rata including goodwill",
-       "Only to other assets first",
-       "Entirely to the largest asset"
+       "Pro rata across all CGU assets, including goodwill",
+       "Only to the other assets first, and then to goodwill",
+       "Entirely to the largest asset in the cash-generating unit"
       ],
       "a": 0,
       "e": "IAS 36 allocates CGU impairments first against goodwill."
@@ -372,10 +372,10 @@
      {
       "q": "How is a non-current asset held for sale measured?",
       "o": [
-       "At the higher of carrying amount and fair value",
-       "At cost less continuing depreciation",
+       "At the higher of carrying amount and fair value, with increases recognised in other comprehensive income",
+       "At cost less continuing depreciation, because held-for-sale classification does not change IAS 16 measurement",
        "At the lower of carrying amount and fair value less costs to sell, with no depreciation",
-       "At fair value with gains in profit or loss"
+       "At fair value, with gains and losses in profit or loss even when fair value exceeds carrying amount"
       ],
       "a": 2,
       "e": "IFRS 5 uses the lower of carrying amount and fair value less costs to sell, and depreciation ceases."
@@ -424,10 +424,10 @@
      {
       "q": "Equity investments are normally measured at:",
       "o": [
-       "Cost in all cases",
-       "FVOCI with recycling",
+       "At cost in all cases, because unquoted equity investments cannot subsequently be measured at fair value",
+       "At FVOCI with recycling of cumulative gains and losses to profit or loss on disposal of the investment",
        "Fair value through profit or loss, unless an irrevocable FVOCI election is made",
-       "Amortised cost"
+       "At amortised cost, in the same way as debt instruments held to collect contractual cash flows"
       ],
       "a": 2,
       "e": "Equity instruments are at FVTPL by default, with an irrevocable election for FVOCI without recycling."
@@ -435,9 +435,9 @@
      {
       "q": "Financial assets may be reclassified only when:",
       "o": [
-       "Fair value changes",
-       "Management wants lower volatility",
-       "Every year end",
+       "The fair value of the assets changes significantly",
+       "Management wants to reduce volatility in profit or loss",
+       "Every year end, because classification is reassessed annually",
        "The entity changes its business model for managing them"
       ],
       "a": 3,
@@ -468,10 +468,10 @@
      {
       "q": "For trade receivables without a significant financing component, IFRS 9 requires:",
       "o": [
-       "The general approach starting at 12-month ECL",
-       "The incurred loss model",
+       "The general approach, starting with a 12-month expected credit loss allowance",
+       "The incurred loss model, recognising impairment only when there is objective evidence",
        "The simplified approach, with lifetime expected credit losses",
-       "No impairment"
+       "No impairment, because such receivables continue to be measured at the invoice amount"
       ],
       "a": 2,
       "e": "The simplified approach always measures the allowance at lifetime expected credit losses."
@@ -487,9 +487,9 @@
      {
       "q": "A contract contains a lease if it:",
       "o": [
-       "Transfers legal title at the end",
-       "Lasts more than 12 months",
-       "Has fixed payments",
+       "Transfers legal title to the underlying asset at the end of the contract, whether or not the customer controls its use",
+       "Lasts more than 12 months, because shorter arrangements are accounted for as service contracts rather than leases",
+       "Has only fixed payments, because an arrangement with variable payments cannot meet the IFRS 16 definition of a lease",
        "Conveys the right to control the use of an identified asset for a period of time in exchange for consideration"
       ],
       "a": 3,
@@ -509,10 +509,10 @@
      {
       "q": "Which leases may a lessee exempt from recognition?",
       "o": [
-       "All property leases",
+       "All property leases, but not leases of equipment",
        "Short-term leases and leases of low-value assets",
-       "Related party leases",
-       "Leases with variable payments"
+       "Leases entered into with related parties of the lessee",
+       "Leases in which the contractual payments are variable"
       ],
       "a": 1,
       "e": "IFRS 16 allows exemptions for short-term leases and low-value asset leases."
@@ -520,10 +520,10 @@
      {
       "q": "A lessor classifies a lease as a finance lease when:",
       "o": [
-       "The lease is longer than five years",
-       "Payments are fixed",
+       "The lease is longer than five years, because IFRS 16 uses a fixed duration test for lessor classification",
+       "Payments are fixed, because variable payments require the lessor to classify the lease as operating",
        "It transfers substantially all the risks and rewards incidental to ownership",
-       "The lessee is a related party"
+       "The lessee is a related party, because related-party leases are always finance leases for the lessor"
       ],
       "a": 2,
       "e": "Lessor classification depends on whether substantially all risks and rewards of ownership transfer."
@@ -531,9 +531,9 @@
      {
       "q": "If a sale and leaseback transfer is not a sale under IFRS 15, the seller-lessee:",
       "o": [
-       "Derecognises the asset and records a gain",
-       "Records a right-of-use asset",
-       "Records revenue",
+       "Derecognises the asset and records a gain, then recognises a right-of-use asset for the leaseback",
+       "Records a right-of-use asset and a lease liability, because every sale and leaseback is a lease",
+       "Records revenue for the proceeds, because transferring possession of the asset is treated as a sale",
        "Keeps the asset and recognises a financial liability for the proceeds"
       ],
       "a": 3,
@@ -551,9 +551,9 @@
       "q": "Contributions to a defined contribution plan are:",
       "o": [
        "Expensed as the employee provides service",
-       "Recognised in OCI",
-       "Held as an asset until retirement",
-       "Measured using the projected unit credit method"
+       "Recognised in other comprehensive income",
+       "Held as an asset until the employee retires",
+       "Measured by the projected unit credit method"
       ],
       "a": 0,
       "e": "The employer's obligation is limited to contributions payable, which are expensed as service is provided."
@@ -561,10 +561,10 @@
      {
       "q": "Remeasurements of a net defined benefit liability are recognised:",
       "o": [
-       "In profit or loss",
+       "In profit or loss, because every change in the net defined benefit liability affects current performance",
        "In other comprehensive income, without later reclassification to profit or loss",
-       "As deferred income",
-       "Directly in retained earnings"
+       "As deferred income, released to profit or loss over the remaining working lives of the members",
+       "Directly in retained earnings, bypassing both profit or loss and other comprehensive income"
       ],
       "a": 1,
       "e": "IAS 19 requires remeasurements to be recognised in OCI."
@@ -572,10 +572,10 @@
      {
       "q": "The asset ceiling is:",
       "o": [
-       "The fair value of plan assets",
-       "The maximum tax-deductible contribution",
+       "The fair value of plan assets, which is the maximum surplus that can be recognised on the plan",
+       "The maximum tax-deductible contribution for the current period under local tax legislation",
        "The present value of refunds from the plan or reductions in future contributions",
-       "The defined benefit obligation"
+       "The defined benefit obligation, because a recognised surplus cannot exceed the obligation"
       ],
       "a": 2,
       "e": "A surplus is limited to the asset ceiling."
@@ -583,9 +583,9 @@
      {
       "q": "A deferred tax asset is recognised:",
       "o": [
-       "In full always",
-       "Never",
-       "Only when agreed by the tax authority",
+       "In full always, because deductible temporary differences always give rise to a recognised asset",
+       "Never, because IAS 12 prohibits recognition of deferred tax assets from deductible differences",
+       "Only when agreed by the tax authority, because recoverability must be confirmed before recognition",
        "To the extent that it is probable that taxable profit will be available"
       ],
       "a": 3,
@@ -595,9 +595,9 @@
       "q": "Equity-settled share-based payments to employees are measured at:",
       "o": [
        "The grant-date fair value of the equity instruments",
-       "Intrinsic value at exercise",
-       "Fair value of services at settlement",
-       "Fair value at each reporting date"
+       "Intrinsic value of the instruments at the exercise date",
+       "Fair value of the employee services at settlement date",
+       "Fair value of the instruments at each reporting date"
       ],
       "a": 0,
       "e": "IFRS 2 measures equity-settled employee awards at grant-date fair value."
@@ -605,10 +605,10 @@
      {
       "q": "Cash-settled share-based payments are remeasured:",
       "o": [
-       "Only at settlement",
+       "Only at settlement, using grant-date fair value until then",
        "At each reporting date, with changes in profit or loss",
-       "In OCI",
-       "Never after grant date"
+       "In OCI, because the remeasurement is not later recycled",
+       "Never after grant date, as for equity-settled awards"
       ],
       "a": 1,
       "e": "Cash-settled liabilities are remeasured to fair value at each reporting date."
@@ -624,10 +624,10 @@
      {
       "q": "A provision is recognised when there is a present obligation from a past event and:",
       "o": [
-       "An outflow is possible",
-       "Management intends to spend money",
+       "An outflow is possible, so a provision is required",
+       "Management intends to incur the future expenditure",
        "An outflow is probable and can be estimated reliably",
-       "An outflow is remote"
+       "An outflow is remote, but a past event has occurred"
       ],
       "a": 2,
       "e": "IAS 37 requires a present obligation, probable outflow and reliable estimate."
@@ -635,9 +635,9 @@
      {
       "q": "A contingent liability is:",
       "o": [
-       "Neither recognised nor disclosed",
-       "Recognised and disclosed always",
-       "Recognised as a provision",
+       "Neither recognised nor disclosed in the financial statements",
+       "Recognised and disclosed in all cases, like a provision",
+       "Recognised as a provision at the expected outflow",
        "Not recognised but disclosed unless the outflow is remote"
       ],
       "a": 3,
@@ -699,9 +699,9 @@
       "q": "Fair value under IFRS 13 is:",
       "o": [
        "The price to sell an asset or transfer a liability in an orderly transaction between market participants at the measurement date",
-       "The value in use",
-       "A forced sale price",
-       "The price paid to acquire an asset"
+       "The value in use of the asset, being the present value of cash flows expected from continuing use of the asset",
+       "A forced sale price in a distressed transaction, because fair value is the amount obtainable in a quick sale",
+       "The price paid to acquire an asset, because IFRS 13 defines fair value as an entry price of the entity"
       ],
       "a": 0,
       "e": "Fair value is an exit price between market participants."
@@ -709,10 +709,10 @@
      {
       "q": "Level 1 inputs are:",
       "o": [
-       "Unobservable inputs",
+       "Unobservable inputs based on the entity's own data",
        "Quoted prices in active markets for identical assets or liabilities",
-       "Historic cost",
-       "Other observable inputs"
+       "Historic cost, adjusted only for depreciation or impairment",
+       "Quoted prices for similar assets in markets that are not active"
       ],
       "a": 1,
       "e": "Level 1 inputs are quoted prices in active markets for identical items."
@@ -731,9 +731,9 @@
      {
       "q": "Which subtotals does IFRS 18 introduce?",
       "o": [
-       "Adjusted operating profit and underlying profit",
-       "Gross profit and EBITDA",
-       "Profit before tax and total comprehensive income",
+       "Adjusted operating profit and underlying profit as new subtotals",
+       "Gross profit and EBITDA, newly required by IFRS 18",
+       "Profit before tax and total comprehensive income, newly required",
        "Operating profit and profit before financing and income taxes"
       ],
       "a": 3,
@@ -753,10 +753,10 @@
      {
       "q": "Where are management-defined performance measures disclosed under IFRS 18?",
       "o": [
-       "Only in management commentary",
+       "Only in management commentary, because management-defined performance measures sit outside the financial statements",
        "In a single note, with a reconciliation to the most directly comparable IFRS subtotal",
-       "Only in investor presentations",
-       "In the statement of changes in equity"
+       "Only in investor presentations, with no disclosure of management-defined measures required in the IFRS accounts",
+       "In the statement of changes in equity, because management-defined measures are treated as reserve movements"
       ],
       "a": 1,
       "e": "IFRS 18 requires MPM disclosures in a single note with reconciliations."
@@ -778,10 +778,10 @@
      {
       "q": "Under IFRS 10, control requires power over the investee, exposure to variable returns and:",
       "o": [
-       "Ownership of more than 50% in all cases",
-       "The right to appoint one director",
+       "Ownership of more than 50% of the voting rights",
+       "The right to appoint one director to the board",
        "The ability to use power to affect those returns",
-       "Significant influence"
+       "Significant influence over the investee"
       ],
       "a": 2,
       "e": "IFRS 10 defines control using three elements."
@@ -789,9 +789,9 @@
      {
       "q": "A business must include at least:",
       "o": [
-       "Employees and premises",
-       "A separate legal entity",
-       "Goodwill",
+       "Employees and premises, because a business cannot exist without a workforce and a physical location",
+       "A separate legal entity, because IFRS 3 applies the business definition only to incorporated acquirees",
+       "Goodwill, because an acquired set of activities is a business only if goodwill arises on acquisition",
        "An input and a substantive process that together significantly contribute to creating outputs"
       ],
       "a": 3,
@@ -801,9 +801,9 @@
       "q": "Identifiable assets and liabilities acquired in a business combination are measured at:",
       "o": [
        "Acquisition-date fair value, with limited exceptions",
-       "Value in use",
-       "Historical cost",
-       "Carrying amounts in the acquiree's books"
+       "Value in use of the acquired assets and liabilities",
+       "Historical cost as originally recorded by the acquiree",
+       "Carrying amounts reported in the acquiree's own books"
       ],
       "a": 0,
       "e": "IFRS 3 uses acquisition-date fair value."
@@ -811,10 +811,10 @@
      {
       "q": "Acquisition-related costs such as professional fees are:",
       "o": [
-       "Capitalised as an intangible",
+       "Capitalised as an intangible asset of the acquirer",
        "Expensed as incurred, except costs of issuing debt or equity",
-       "Added to goodwill",
-       "Included in consideration"
+       "Added to goodwill as part of consideration transferred",
+       "Included in consideration, increasing goodwill recognised"
       ],
       "a": 1,
       "e": "IFRS 3 requires acquisition-related costs to be expensed."
@@ -822,10 +822,10 @@
      {
       "q": "At acquisition, NCI may be measured:",
       "o": [
-       "Only at fair value",
-       "Only at proportionate share",
+       "Only at fair value, because IFRS 3 requires the full goodwill method in every combination",
+       "Only at its proportionate share of identifiable net assets, because NCI goodwill is prohibited",
        "At fair value or at its proportionate share of identifiable net assets",
-       "At nil"
+       "At nil, because NCI is recognised only later, when dividends are declared to those shareholders"
       ],
       "a": 2,
       "e": "IFRS 3 allows either method for each business combination."
@@ -833,9 +833,9 @@
      {
       "q": "After initial recognition, goodwill is:",
       "o": [
-       "Written off to equity",
-       "Amortised over up to 20 years",
-       "Revalued annually",
+       "Written off immediately to equity on acquisition",
+       "Amortised over a presumed maximum of 20 years",
+       "Revalued annually to fair value through OCI",
        "Not amortised but tested for impairment at least annually"
       ],
       "a": 3,
@@ -863,10 +863,10 @@
      {
       "q": "A subsidiary sells goods to its parent and some remain in inventory. The unrealised profit elimination:",
       "o": [
-       "Reduces only the parent's profit",
+       "Reduces only the parent's profit, not the subsidiary's",
        "Reduces the subsidiary's profit and the NCI's share",
-       "Increases inventory",
-       "Is not required"
+       "Increases inventory by the amount of unrealised profit",
+       "Is not required when the subsidiary is the selling entity"
       ],
       "a": 1,
       "e": "When the subsidiary is the seller, the adjustment affects the subsidiary's profit and therefore NCI."
@@ -874,10 +874,10 @@
      {
       "q": "Consolidated retained earnings include:",
       "o": [
-       "All of the subsidiaries' retained earnings including pre-acquisition",
-       "Only the parent's own retained earnings",
+       "All of the subsidiaries' retained earnings, including pre-acquisition profits, plus the parent's own retained earnings",
+       "Only the parent's own retained earnings, because subsidiaries' profits are not included in the group total",
        "The parent's share of subsidiaries' post-acquisition retained earnings, after consolidation adjustments",
-       "The NCI's share of post-acquisition profits"
+       "The NCI's share of post-acquisition profits, which is included in group retained earnings rather than in NCI"
       ],
       "a": 2,
       "e": "Only the parent's share of post-acquisition profits is included."
@@ -885,9 +885,9 @@
      {
       "q": "In a business combination achieved in stages, the previously held interest is:",
       "o": [
-       "Written off to goodwill",
-       "Remeasured through OCI",
-       "Kept at cost",
+       "Written off to goodwill, because the original holding is replaced by the controlling interest",
+       "Remeasured through OCI, with the gain or loss kept outside profit or loss",
+       "Kept at cost, because a step acquisition does not change measurement of the original holding",
        "Remeasured to fair value, with the gain or loss in profit or loss"
       ],
       "a": 3,
@@ -897,9 +897,9 @@
       "q": "A purchase of additional shares in a subsidiary after control is obtained is:",
       "o": [
        "An equity transaction, with no goodwill adjustment",
-       "A new business combination",
-       "An increase in share capital",
-       "A disposal"
+       "A new business combination, with goodwill recalculated",
+       "An increase in the share capital of the parent",
+       "A disposal of part of the interest to the NCI"
       ],
       "a": 0,
       "e": "Changes in ownership without loss of control are equity transactions."
@@ -970,10 +970,10 @@
      {
       "q": "Exchange differences on translating a foreign operation are recognised:",
       "o": [
-       "In share capital",
-       "In profit or loss each period",
+       "In share capital of the parent entity",
+       "In profit or loss in each reporting period",
        "In OCI and accumulated in equity until disposal",
-       "Against goodwill"
+       "Against goodwill arising on the foreign operation"
       ],
       "a": 2,
       "e": "Translation differences on foreign operations go to OCI."
@@ -1022,10 +1022,10 @@
      {
       "q": "In separate financial statements, IAS 27 allows investments in subsidiaries to be accounted for:",
       "o": [
-       "Only by the equity method",
-       "Only at fair value",
+       "Only by the equity method, as for investments in associates",
+       "Only at fair value, measured in accordance with IFRS 13",
        "At cost, in accordance with IFRS 9, or using the equity method",
-       "Only by consolidation"
+       "Only by consolidation, on a line-by-line basis"
       ],
       "a": 2,
       "e": "IAS 27 permits these three methods."
@@ -1033,9 +1033,9 @@
      {
       "q": "Which is a condition for the IFRS 10 exemption from consolidation?",
       "o": [
-       "Subsidiaries are profitable",
-       "There are fewer than ten subsidiaries",
-       "The parent is listed",
+       "The subsidiaries are profitable, because an intermediate parent with losses must always consolidate",
+       "There are fewer than ten subsidiaries, because IFRS 10 sets a numerical limit for the exemption",
+       "The parent is listed, because only publicly traded parents may elect not to consolidate",
        "The parent is a wholly-owned or partially-owned subsidiary whose other owners do not object"
       ],
       "a": 3,
@@ -1045,9 +1045,9 @@
       "q": "IFRS 19 allows eligible subsidiaries to:",
       "o": [
        "Apply IFRS recognition and measurement with reduced disclosures",
-       "Avoid preparing financial statements",
-       "Exclude themselves from consolidation",
-       "Change IFRS recognition requirements"
+       "Avoid preparing any financial statements of their own",
+       "Exclude themselves from the parent's consolidation",
+       "Change IFRS recognition and measurement requirements"
       ],
       "a": 0,
       "e": "IFRS 19 reduces disclosures only."
@@ -1055,10 +1055,10 @@
      {
       "q": "A subsidiary acquired exclusively with a view to resale is:",
       "o": [
-       "Measured at cost",
+       "Measured at cost in the consolidated financial statements, because a subsidiary held for resale is treated as inventory",
        "Classified as held for sale and presented as a discontinued operation, if IFRS 5 criteria are met",
-       "Excluded from consolidation",
-       "Accounted for as an associate"
+       "Excluded from consolidation, because a subsidiary acquired exclusively with a view to resale is not controlled",
+       "Accounted for as an associate, because the intention to resell means the parent has significant influence only"
       ],
       "a": 1,
       "e": "Such subsidiaries meet the definition of a discontinued operation."
@@ -1091,9 +1091,9 @@
      {
       "q": "Ratios are most useful when:",
       "o": [
-       "Calculated without reading the notes",
-       "Viewed in isolation",
-       "Compared with statutory benchmarks only",
+       "Calculated without reading the notes to the accounts",
+       "Viewed in isolation for a single reporting period",
+       "Compared only with statutory or regulatory benchmarks",
        "Compared over time and with similar entities"
       ],
       "a": 3,
@@ -1103,9 +1103,9 @@
       "q": "Profits rising while operating cash flow falls may suggest:",
       "o": [
        "Profits are not converting into cash, for example due to rising receivables",
-       "The company is certainly stronger",
-       "Revenue recognition must be correct",
-       "There is no liquidity risk"
+       "The company is certainly stronger, because rising profit is more reliable than operating cash flow",
+       "Revenue recognition must be correct, because higher profit confirms that IFRS 15 was applied properly",
+       "There is no liquidity risk, because falling operating cash flow is offset by the rise in profit"
       ],
       "a": 0,
       "e": "Divergence between profit and cash flow can indicate working capital strain or aggressive recognition."
@@ -1113,10 +1113,10 @@
      {
       "q": "Non-financial indicators are useful because they:",
       "o": [
-       "Are always audited",
+       "Are always audited, so they provide more reliable evidence than the financial statement figures",
        "Can give insight into drivers of future performance and sustainability",
-       "Must appear in profit or loss",
-       "Replace financial statements"
+       "Must appear in profit or loss as recognised income of the period",
+       "Replace financial statements, because users now rely on non-financial indicators rather than profit"
       ],
       "a": 1,
       "e": "Non-financial information complements financial information."
@@ -1124,10 +1124,10 @@
      {
       "q": "When answering an analysis question, you should:",
       "o": [
-       "List every ratio possible",
-       "Only describe the figures",
+       "List every ratio possible, regardless of whether the ratios are relevant to the scenario",
+       "Only describe the figures, without explaining what they mean for the stakeholder",
        "Interpret the figures from the stakeholder's perspective in the scenario",
-       "Ignore the scenario"
+       "Ignore the scenario, because analysis marks depend only on accurate ratio calculations"
       ],
       "a": 2,
       "e": "SBR rewards application to the stakeholder and scenario."
@@ -1143,9 +1143,9 @@
      {
       "q": "Basic EPS is calculated as:",
       "o": [
-       "Profit divided by closing shares",
-       "Total comprehensive income divided by shares issued",
-       "Profit before tax divided by year-end shares",
+       "Profit for the period divided by the number of ordinary shares in issue at the reporting date, without a weighted average",
+       "Total comprehensive income divided by the number of ordinary shares issued during the reporting period by the parent",
+       "Profit before tax divided by the year-end number of ordinary shares, without adjusting for the weighted average",
        "Profit attributable to ordinary equity holders of the parent divided by the weighted average number of ordinary shares"
       ],
       "a": 3,
@@ -1155,9 +1155,9 @@
       "q": "A bonus issue is treated in EPS as if it occurred:",
       "o": [
        "At the beginning of the earliest period presented",
-       "It is ignored",
-       "On the date of issue",
-       "At the end of the period"
+       "Ignored, because resources and profit are unchanged",
+       "On the date of issue, adjusting only the later months",
+       "At the period end, leaving comparative EPS unadjusted"
       ],
       "a": 0,
       "e": "Bonus issues are applied retrospectively to all periods presented."
@@ -1165,10 +1165,10 @@
      {
       "q": "Diluted EPS reflects:",
       "o": [
-       "Earnings before discontinued operations",
+       "Earnings before the results of discontinued operations",
        "The effect of dilutive potential ordinary shares",
-       "Only bonus issues",
-       "Preference dividends received"
+       "Only the effect of bonus issues of ordinary shares",
+       "Preference dividends received by the parent entity"
       ],
       "a": 1,
       "e": "Diluted EPS includes dilutive potential ordinary shares."
@@ -1176,10 +1176,10 @@
      {
       "q": "Operating segments under IFRS 8 are identified based on:",
       "o": [
-       "Auditor choice",
-       "Geography only",
+       "The external auditor's choice of segments to report",
+       "Geography only, based on the markets the entity serves",
        "Components reviewed by the chief operating decision maker",
-       "Legal entities"
+       "Legal entities, with each subsidiary as its own segment"
       ],
       "a": 2,
       "e": "IFRS 8 uses the management approach."
@@ -1187,9 +1187,9 @@
      {
       "q": "A segment meets the revenue threshold if its revenue is at least:",
       "o": [
-       "50% of group revenue",
-       "25% of group revenue",
-       "5% of group revenue",
+       "50% of the revenue reported by the group",
+       "25% of the revenue reported by the group",
+       "5% of the revenue reported by the group",
        "10% of combined revenue of all operating segments"
       ],
       "a": 3,
@@ -1199,9 +1199,9 @@
       "q": "Alternative performance measures can reduce comparability because:",
       "o": [
        "They are not defined by IFRS and may be calculated differently",
-       "They exclude all recurring items by definition",
-       "They must be on the face of profit or loss",
-       "They are always audited"
+       "They exclude every recurring cost by definition",
+       "They must appear on the face of profit or loss",
+       "They are always audited, so users may rely on them more than on the IFRS figures"
       ],
       "a": 0,
       "e": "Lack of standard definitions reduces comparability."
@@ -1223,10 +1223,10 @@
      {
       "q": "When a new standard has been issued but is not yet effective, IAS 8 requires disclosure of:",
       "o": [
-       "Only favourable impacts",
+       "Only favourable impacts, because IAS 8 does not require disclosure of effects that reduce profit",
        "Known or reasonably estimable information relevant to assessing its possible impact",
-       "Restated current figures",
-       "Nothing until it is effective"
+       "Restated current figures, as if the new standard had already been applied in the primary statements",
+       "Nothing until it is effective, because IAS 8 requires disclosure only after application begins"
       ],
       "a": 1,
       "e": "IAS 8 requires disclosure about standards issued but not yet effective."
@@ -1257,9 +1257,9 @@
       "q": "Climate regulation that shortens the life of a plant may require:",
       "o": [
        "A revision of useful life and consideration of impairment",
-       "Immediate held-for-sale classification",
-       "Treatment as a prior period error",
-       "No change"
+       "Immediate classification of the plant as held for sale",
+       "Treatment as a prior period error, with restatement",
+       "No change, because useful lives are fixed at acquisition"
       ],
       "a": 0,
       "e": "Changes in expected use affect useful lives and may indicate impairment."
@@ -1267,10 +1267,10 @@
      {
       "q": "A natural disaster after the reporting date is:",
       "o": [
-       "A prior period error",
+       "A prior period error requiring restatement of the accounts",
        "A non-adjusting event, disclosed if material",
-       "Ignored",
-       "An adjusting event"
+       "Ignored, and not mentioned in the financial statements",
+       "An adjusting event, because year-end conditions existed"
       ],
       "a": 1,
       "e": "It reflects conditions arising after the reporting date."
@@ -1286,10 +1286,10 @@
      {
       "q": "The objective of IFRS S1 is to require disclosure of:",
       "o": [
-       "A replacement for financial statements",
-       "Environmental provisions",
+       "A replacement for financial statements, because IFRS S1 is intended to supersede IFRS reporting",
+       "Environmental provisions, because IFRS S1 requires sustainability obligations to be recognised",
        "Sustainability-related risks and opportunities useful to primary users",
-       "Carbon emissions as assets"
+       "Carbon emissions as assets, because IFRS S1 treats emissions allowances as sustainability assets"
       ],
       "a": 2,
       "e": "IFRS S1 focuses on sustainability-related risks and opportunities for primary users."
@@ -1297,9 +1297,9 @@
      {
       "q": "The four core content areas in IFRS S1 are:",
       "o": [
-       "Materiality, prudence, comparability, timeliness",
-       "Planning, doing, checking, acting",
-       "Revenue, expenses, assets and liabilities",
+       "Materiality, prudence, comparability and timeliness as core content",
+       "Planning, doing, checking and acting as the four reporting stages",
+       "Revenue, expenses, assets and liabilities as the core metrics",
        "Governance, strategy, risk management, and metrics and targets"
       ],
       "a": 3,
@@ -1330,10 +1330,10 @@
      {
       "q": "A key difference between ESRS and the ISSB standards is that:",
       "o": [
-       "There are no differences",
-       "ESRS focus only on shareholders",
+       "There are no differences, because ESRS and the ISSB standards use identical materiality concepts",
+       "ESRS focus only on shareholders, while the ISSB standards are designed for a wider stakeholder group",
        "ESRS apply double materiality, while the ISSB standards focus on financial materiality",
-       "The ISSB standards apply double materiality"
+       "The ISSB standards apply double materiality, while ESRS focus only on financial materiality for investors"
       ],
       "a": 2,
       "e": "ESRS use double materiality including impact materiality."
